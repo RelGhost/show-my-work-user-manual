@@ -1,0 +1,1831 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Show My Work (recursive-v2.6) — Training Guide &amp; Complete User Manual</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0ic213LWxvZ28iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiPgogICAgICAgIDxkZWZzPgogICAgICAgICAgPGZpbHRlciBpZD0ic29mdERlcHRoIiB4PSItMTIlIiB5PSItMTIlIiB3aWR0aD0iMTI0JSIgaGVpZ2h0PSIxMjQlIj4KICAgICAgICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjUiIHN0ZERldmlhdGlvbj0iNCIgZmxvb2QtY29sb3I9IiMwMDAwMDAiIGZsb29kLW9wYWNpdHk9IjAuNCIvPgogICAgICAgICAgPC9maWx0ZXI+CiAgICAgICAgPC9kZWZzPgoKICAgICAgICA8IS0tIE1hc3RlciBHcm91cCBDZW50ZXJlZCBWZXJ0aWNhbGx5IChQcmVzZXJ2ZXMgMTAwJSBvZiBWMiBSZWxhdGl2ZSBDb29yZGluYXRlcykgLS0+CiAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwgNDIpIj4KCiAgICAgICAgICA8IS0tID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PSAtLT4KICAgICAgICAgIDwhLS0gTEFZRVIgMTogT1BFTiBCUklFRkNBU0UgQkFDSyBMSUQgJiBIQU5ETEUgKEVYQUNUIFYyIEdFT01FVFJZKSAgIC0tPgogICAgICAgICAgPCEtLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gLS0+CiAgICAgICAgICA8ZyBpZD0iYnJpZWZjYXNlLWJhY2siPgogICAgICAgICAgICA8IS0tIE1pbmltYWxpc3QgQnJpZWZjYXNlIFRvcCBIYW5kbGUgLS0+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0yMTQgMTc2IFYxNTIgQzIxNCAxNDAgMjIzIDEzMiAyMzUgMTMyIEgyNzcgQzI4OSAxMzIgMjk4IDE0MCAyOTggMTUyIFYxNzYiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0yMTQgMTc2IFYxNTIgQzIxNCAxNDAgMjIzIDEzMiAyMzUgMTMyIEgyNzcgQzI4OSAxMzIgMjk4IDE0MCAyOTggMTUyIFYxNzYiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gT3BlbiBUaWx0ZWQgQmFjayBMaWQgLS0+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMzggMTc0IEMxMzggMTY0IDE0NiAxNTYgMTU2IDE1NiBIMzU2IEMzNjYgMTU2IDM3NCAxNjQgMzc0IDE3NCBMMzk0IDIzNiBIMTE4IEwxMzggMTc0IFoiIGZpbGw9IiMwOTA5MEIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gUmVjZXNzZWQgRGFyayBJbnRlcmlvciBNb3V0aCBvZiB0aGUgT3BlbiBCYWcgLS0+CiAgICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMTMwLDIzNCAxNTAsMTc0IDM2MiwxNzQgMzgyLDIzNCIgZmlsbD0iIzI3MjcyQSIgc3Ryb2tlPSIjNTI1MjVCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gSW5uZXIgU2lkZSBHdXNzZXRzIC0tPgogICAgICAgICAgICA8cG9seWdvbiBwb2ludHM9IjExOCwyMzYgMTM4LDE3NCAxNTAsMTkyIDEzNCwyMzYiIGZpbGw9IiM1MjUyNUIiLz4KICAgICAgICAgICAgPHBvbHlnb24gcG9pbnRzPSIzOTQsMjM2IDM3NCwxNzQgMzYyLDE5MiAzNzgsMjM2IiBmaWxsPSIjNTI1MjVCIi8+CiAgICAgICAgICA8L2c+CgogICAgICAgICAgPCEtLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gLS0+CiAgICAgICAgICA8IS0tIExBWUVSIDI6IENBU0NBRElORyBJQ09OUyAoRVhBQ1QgVjIgUE9TSVRJT05TICsgSE9VUkdMQVNTKSAgICAgICAtLT4KICAgICAgICAgIDwhLS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IC0tPgogICAgICAgICAgPGcgaWQ9ImZhbGxpbmctaWNvbnMiIGZpbHRlcj0idXJsKCNzb2Z0RGVwdGgpIj4KCiAgICAgICAgICAgIDwhLS0gQURERUQgSVRFTTogSE9VUkdMQVNTIChEcm9wcGluZyBjbGVhbmx5IGluIHRoZSB1cHBlci1jZW50ZXIgcG9ja2V0KSAtLT4KICAgICAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjIyLCA0Nikgcm90YXRlKDkpIj4KICAgICAgICAgICAgICA8IS0tIDNEIElzb21ldHJpYyBTaWRlIEVkZ2UgKFNsYXRlKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSItNCIgeT0iNSIgd2lkdGg9IjU2IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gQ3Jpc3AgV2hpdGUgVGlsZSBGYWNlIC0tPgogICAgICAgICAgICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI1NiIgaGVpZ2h0PSI2NCIgcng9IjEzIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgICAgPCEtLSBIb3VyZ2xhc3MgVG9wICYgQm90dG9tIEZyYW1lIEJhcnMgLS0+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjE0IiB5MT0iMTMiIHgyPSI0MiIgeTI9IjEzIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjE0IiB5MT0iNTEiIHgyPSI0MiIgeTI9IjUxIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgICAgPCEtLSBIb3VyZ2xhc3MgR2xhc3MgQ2hhbWJlcnMgLS0+CiAgICAgICAgICAgICAgPHBhdGggZD0iTTE3IDEzIEMxNyAyMyAyOCAyOCAyOCAzMiBDMjggMzYgMTcgNDEgMTcgNTEgSDM5IEMzOSA0MSAyOCAzNiAyOCAzMiBDMjggMjggMzkgMjMgMzkgMTMgWiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8IS0tIFRyaWNrbGluZyBTYW5kIC0tPgogICAgICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMjEsMjAgMzUsMjAgMjgsMjgiIGZpbGw9IiMwOTA5MEIiLz4KICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIyOCIgY3k9IjM3IiByPSIxLjYiIGZpbGw9IiMwOTA5MEIiLz4KICAgICAgICAgICAgICA8cGF0aCBkPSJNMjAgNDkgQzIzIDQzIDMzIDQzIDM2IDQ5IFoiIGZpbGw9IiMwOTA5MEIiLz4KICAgICAgICAgICAgPC9nPgoKICAgICAgICAgICAgPCEtLSAxLiBVUFBFUi1MRUZUIFRVTUJMSU5HIElDT046IFRBU0tTIChFeGFjdCBWMiBQb3NpdGlvbjogMTM2LCA5NCwgcm90IC0yMikgLS0+CiAgICAgICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzNiwgOTQpIHJvdGF0ZSgtMjIpIj4KICAgICAgICAgICAgICA8IS0tIDNEIElzb21ldHJpYyBTaWRlIEVkZ2UgKFNsYXRlKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSItNCIgeT0iNSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gQ3Jpc3AgV2hpdGUgVGlsZSBGYWNlIC0tPgogICAgICAgICAgICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgICAgPCEtLSBCb2xkIEJsYWNrIENoZWNrbWFyayAtLT4KICAgICAgICAgICAgICA8cGF0aCBkPSJNMTcgMzEgTDI2IDQwIEw0NCAyMCIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgICAgICAgICA8L2c+CgogICAgICAgICAgICA8IS0tIDIuIFVQUEVSLVJJR0hUIFRVTUJMSU5HIElDT046IENPTU1VTklDQVRJT04gKEV4YWN0IFYyIFBvc2l0aW9uOiAyOTgsIDc4LCByb3QgMTkpIC0tPgogICAgICAgICAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTgsIDc4KSByb3RhdGUoMTkpIj4KICAgICAgICAgICAgICA8IS0tIDNEIElzb21ldHJpYyBTaWRlIEVkZ2UgKFNsYXRlKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSI0IiB5PSI1IiB3aWR0aD0iNjQiIGhlaWdodD0iNTQiIHJ4PSIxNCIgZmlsbD0iIzUyNTI1QiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgICAgICAgICAgIDwhLS0gTWFpbiBEYXJrIENoYXJjb2FsIEJ1YmJsZSBGYWNlIChSZXN0b3JlZCBmcm9tIFYyKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNjQiIGhlaWdodD0iNTQiIHJ4PSIxNCIgZmlsbD0iIzA5MDkwQiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMuNSIvPgogICAgICAgICAgICAgIDwhLS0gU3BlZWNoIFRhaWwgUG9pbnRpbmcgRG93biBJbnRvIHRoZSBCYWcgLS0+CiAgICAgICAgICAgICAgPHBvbHlnb24gcG9pbnRzPSIxNiw1MiAxMCw2NiAyOCw1MiIgZmlsbD0iIzA5MDkwQiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8bGluZSB4MT0iMTUiIHkxPSI1MiIgeDI9IjI3IiB5Mj0iNTIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgICAgICAgICAgICAgPCEtLSBNaW5pbWFsaXN0IFdoaXRlIE1lc3NhZ2UgRG90cyAtLT4KICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjI3IiByPSI0IiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNyIgcj0iNCIgZmlsbD0iI0ZGRkZGRiIvPgogICAgICAgICAgICAgIDxjaXJjbGUgY3g9IjQ0IiBjeT0iMjciIHI9IjQiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgICAgICAgPC9nPgoKICAgICAgICAgICAgPCEtLSAzLiBMT1dFUi1MRUZUIFNVQk1FUkdJTkcgSUNPTjogRklMRVMgKEV4YWN0IFYyIFBvc2l0aW9uOiAxODgsIDE0Niwgcm90IC0xNCkgLS0+CiAgICAgICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4OCwgMTQ2KSByb3RhdGUoLTE0KSI+CiAgICAgICAgICAgICAgPCEtLSBEb2N1bWVudCBTaGFkb3cgU3RhY2sgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iLTUiIHk9IjUiIHdpZHRoPSI2MiIgaGVpZ2h0PSI3OCIgcng9IjkiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gRG9jdW1lbnQgU2hlZXQgKEJvdHRvbSBoYWxmIHR1Y2tlZCBiZWhpbmQgTGF5ZXIgMyBGcm9udCBXYWxsKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNjIiIGhlaWdodD0iNzgiIHJ4PSI5IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgICAgPCEtLSBGb2xkZWQgQ29ybmVyIEFjY2VudCAtLT4KICAgICAgICAgICAgICA8cG9seWdvbiBwb2ludHM9IjQ0LDAgNjIsMTggNDQsMTgiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8IS0tIE1pbmltYWxpc3QgVGV4dCBCYXJzIC0tPgogICAgICAgICAgICAgIDxsaW5lIHgxPSIxMyIgeTE9IjI2IiB4Mj0iMzUiIHkyPSIyNiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjQuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjEzIiB5MT0iMzkiIHgyPSI0OCIgeTI9IjM5IiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICAgICAgICA8bGluZSB4MT0iMTMiIHkxPSI1MiIgeDI9IjQyIiB5Mj0iNTIiIHN0cm9rZT0iIzUyNTI1QiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICAgICAgICA8L2c+CgogICAgICAgICAgICA8IS0tIDQuIExPV0VSLVJJR0hUIFNVQk1FUkdJTkcgSUNPTjogQkFOSyBDT0lOIChFeGFjdCBWMiBTbG90OiAyNjIsIDEzOCwgcm90IDI0KSAtLT4KICAgICAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYyLCAxMzgpIHJvdGF0ZSgyNCkiPgogICAgICAgICAgICAgIDwhLS0gM0QgQ29pbiBSaW0gRXh0cnVzaW9uIChTbGF0ZSBHcmV5IC0gRXhhY3QgVjIgcj0zNCBzaXplKSAtLT4KICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIzOCIgY3k9IjM5IiByPSIzNCIgZmlsbD0iIzUyNTI1QiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gQ29pbiBGYWNlIChPYnNpZGlhbiBCbGFjayB3aXRoIENyaXNwIFdoaXRlIFJpbSkgLS0+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzQiIGN5PSIzNCIgcj0iMzQiIGZpbGw9IiMwOTA5MEIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1pbGxlZCBJbm5lciBDb2luIFJpbmcgLS0+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzQiIGN5PSIzNCIgcj0iMjcuNSIgc3Ryb2tlPSIjNTI1MjVCIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCAyLjUiLz4KCiAgICAgICAgICAgICAgPCEtLSBDTEFTU0lDIFBJTExBUkVEIEJBTksgQlVJTERJTkcgRU1CTEVNIFNUQU1QRUQgT04gVEhFIENPSU4gLS0+CiAgICAgICAgICAgICAgPCEtLSBCYW5rIFBlZGltZW50IChUcmlhbmd1bGFyIFJvb2YpIC0tPgogICAgICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMzQsMTQgMTcsMjQgNTEsMjQiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8IS0tIEFyY2hpdHJhdmUgQmFyIFVuZGVyIFJvb2YgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMTkiIHk9IjI1LjUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIzIiByeD0iMSIgZmlsbD0iI0ZGRkZGRiIvPgogICAgICAgICAgICAgIDwhLS0gMyBDbGFzc2ljIEJhbmsgQ29sdW1ucyAvIFBpbGxhcnMgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMjEuNSIgeT0iMzAiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNSIgcng9IjAuOCIgZmlsbD0iI0ZGRkZGRiIvPgogICAgICAgICAgICAgIDxyZWN0IHg9IjMxLjkiIHk9IjMwIiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjEyLjUiIHJ4PSIwLjgiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgICAgICAgICA8cmVjdCB4PSI0Mi4zIiB5PSIzMCIgd2lkdGg9IjQuMiIgaGVpZ2h0PSIxMi41IiByeD0iMC44IiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgICAgICAgICAgPCEtLSBCYW5rIEZvdW5kYXRpb24gU3RlcHMgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMTkiIHk9IjQ0IiB3aWR0aD0iMzAiIGhlaWdodD0iMyIgcng9IjEiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgICAgICAgICA8cmVjdCB4PSIxNiIgeT0iNDgiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzLjIiIHJ4PSIxIiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgICAgICAgIDwvZz4KCiAgICAgICAgICA8L2c+CgogICAgICAgICAgPCEtLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gLS0+CiAgICAgICAgICA8IS0tIExBWUVSIDM6IEJSSUVGQ0FTRSBGUk9OVCBXQUxMIChFWEFDVCBWMiBHRU9NRVRSWSAmIE9DQ0xVU0lPTikgICAtLT4KICAgICAgICAgIDwhLS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IC0tPgogICAgICAgICAgPGcgaWQ9ImJyaWVmY2FzZS1mcm9udCIgZmlsdGVyPSJ1cmwoI3NvZnREZXB0aCkiPgogICAgICAgICAgICA8IS0tIE1haW4gQnJpZWZjYXNlIEZyb250IEJvZHkgLS0+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMTIgMjI0IEg0MDAgTDM4NCAzNTIgQzM4MiAzNjUgMzcxIDM3NCAzNTggMzc0IEgxNTQgQzE0MSAzNzQgMTMwIDM2NSAxMjggMzUyIEwxMTIgMjI0IFoiIGZpbGw9IiMwOTA5MEIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gU3VidGxlIEFyY2hpdGVjdHVyYWwgRnJvbnQgUG9ja2V0IFBhbmVsIC0tPgogICAgICAgICAgICA8cGF0aCBkPSJNMTE2IDIyNiBIMzk2IEwzODcgMjg0IEMzODUgMjk0IDM3NiAzMDAgMzY2IDMwMCBIMTQ2IEMxMzYgMzAwIDEyNyAyOTQgMTI1IDI4NCBMMTE2IDIyNiBaIiBmaWxsPSIjMjcyNzJBIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgoKICAgICAgICAgICAgPCEtLSBUb3AgUmltIEhpZ2hsaWdodCBMaXAgLS0+CiAgICAgICAgICAgIDxsaW5lIHgxPSIxMTQiIHkxPSIyMjQiIHgyPSIzOTgiIHkyPSIyMjQiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gTWluaW1hbGlzdCBNb25vY2hyb21lIENsYXNwcyAvIExhdGNoZXMgLS0+CiAgICAgICAgICAgIDxyZWN0IHg9IjE3MiIgeT0iMjgyIiB3aWR0aD0iMjQiIGhlaWdodD0iMzQiIHJ4PSI1IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgIDxsaW5lIHgxPSIxNzgiIHkxPSIyOTkiIHgyPSIxOTAiIHkyPSIyOTkiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICAgICAgICAgIDxyZWN0IHg9IjMxNiIgeT0iMjgyIiB3aWR0aD0iMjQiIGhlaWdodD0iMzQiIHJ4PSI1IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgIDxsaW5lIHgxPSIzMjIiIHkxPSIyOTkiIHgyPSIzMzQiIHkyPSIyOTkiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICAgIDwvZz4KCiAgICAgICAgPC9nPgogICAgICA8L3N2Zz4=" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #f8fafc;
+      --bg-elevated: #f4f4f5;
+      --ink: #09090b;
+      --ink-secondary: #3f3f46;
+      --ink-muted: #71717a;
+      --border: #e4e4e7;
+      --border-strong: #18181b;
+      --chip-bg: #18181b;
+      --chip-fg: #fafafa;
+      --chip-outline-bg: #f4f4f5;
+      --chip-outline-fg: #09090b;
+      --code-bg: #f4f4f5;
+      --ok-bg: #dcfce7;
+      --ok-fg: #166534;
+      --ok-border: #86efac;
+      --warn-bg: #fef3c7;
+      --warn-fg: #92400e;
+      --warn-border: #fcd34d;
+      --sos-bg: #fee2e2;
+      --sos-fg: #991b1b;
+      --sos-border: #fca5a5;
+      --and-bg: #eff6ff;
+      --and-fg: #1d4ed8;
+      --and-border: #bfdbfe;
+      --exercise-bg: #f8fafc;
+      --sidebar-w: 300px;
+      --topbar-h: 58px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #09090b;
+      --bg-subtle: #111114;
+      --bg-elevated: #18181c;
+      --ink: #fafafa;
+      --ink-secondary: #d4d4d8;
+      --ink-muted: #a1a1aa;
+      --border: #27272a;
+      --border-strong: #f4f4f5;
+      --chip-bg: #fafafa;
+      --chip-fg: #09090b;
+      --chip-outline-bg: #1f1f24;
+      --chip-outline-fg: #fafafa;
+      --code-bg: #1f1f24;
+      --ok-bg: rgba(22, 101, 52, 0.25);
+      --ok-fg: #86efac;
+      --ok-border: rgba(134, 239, 172, 0.4);
+      --warn-bg: rgba(146, 64, 14, 0.25);
+      --warn-fg: #fde68a;
+      --warn-border: rgba(252, 211, 77, 0.4);
+      --sos-bg: rgba(153, 27, 27, 0.28);
+      --sos-fg: #fca5a5;
+      --sos-border: rgba(252, 165, 165, 0.45);
+      --and-bg: rgba(29, 78, 216, 0.25);
+      --and-fg: #93c5fd;
+      --and-border: rgba(147, 197, 253, 0.45);
+      --exercise-bg: #121216;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--topbar-h) + 22px);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      font-size: 15.5px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky Top Presenter Bar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      height: var(--topbar-h);
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 20px;
+      gap: 12px;
+    }
+
+    .topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-radius: 8px;
+      width: 36px;
+      height: 36px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: #09090b;
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3px;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .brand-mark img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .hero-brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
+    .hero-brand-row .brand-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 11px;
+      padding: 4px;
+    }
+
+    .brand-titles {
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-weight: 700;
+      font-size: 14.5px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .ctrl-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 34px;
+      padding: 0 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .ctrl-btn:hover {
+      border-color: var(--ink-muted);
+    }
+
+    .ctrl-btn:focus-visible,
+    .nav-link:focus-visible,
+    .sidebar-search input:focus-visible {
+      outline: 2px solid var(--border-strong);
+      outline-offset: 2px;
+    }
+
+    .ctrl-btn-primary {
+      background: var(--chip-bg);
+      color: var(--chip-fg);
+      border-color: var(--chip-bg);
+    }
+
+    /* Shell Layout */
+    .workspace-shell {
+      display: grid;
+      grid-template-columns: var(--sidebar-w) minmax(0, 1fr);
+      max-width: 1480px;
+      margin: 0 auto;
+      align-items: start;
+    }
+
+    /* Sticky Clickable Sidebar Index */
+    .sidebar {
+      position: sticky;
+      top: var(--topbar-h);
+      height: calc(100vh - var(--topbar-h));
+      overflow-y: auto;
+      border-right: 1px solid var(--border);
+      background: var(--bg-subtle);
+      padding: 16px 14px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .sidebar-search {
+      position: relative;
+    }
+
+    .sidebar-search input {
+      width: 100%;
+      height: 36px;
+      padding: 0 30px 0 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 13px;
+    }
+
+    .sidebar-search-hint {
+      position: absolute;
+      right: 9px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--ink-muted);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0 5px;
+      pointer-events: none;
+    }
+
+    .progress-box {
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .progress-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+
+    .progress-track {
+      height: 6px;
+      border-radius: 999px;
+      background: var(--bg-elevated);
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--chip-bg);
+      transition: width 180ms ease;
+    }
+
+    .nav-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .nav-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 6px;
+    }
+
+    .stage-check {
+      margin-top: 9px;
+      width: 15px;
+      height: 15px;
+      accent-color: var(--chip-bg);
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .nav-link {
+      flex: 1;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      padding: 7px 9px;
+      border-radius: 8px;
+      text-decoration: none;
+      color: var(--ink-secondary);
+      font-size: 13px;
+      line-height: 1.35;
+      border: 1px solid transparent;
+    }
+
+    .nav-link:hover {
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    .nav-link.active {
+      background: var(--bg);
+      color: var(--ink);
+      font-weight: 700;
+      border-color: var(--border-strong);
+    }
+
+    .nav-num {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      flex-shrink: 0;
+    }
+
+    .nav-link.active .nav-num {
+      color: var(--ink);
+    }
+
+    .subnav-list {
+      list-style: none;
+      margin: 2px 0 6px 29px;
+      padding: 0 0 0 10px;
+      border-left: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .subnav-list a {
+      display: block;
+      padding: 3px 6px;
+      font-size: 12px;
+      color: var(--ink-muted);
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    .subnav-list a:hover {
+      color: var(--ink);
+      background: var(--bg);
+    }
+
+    /* Main Content Column */
+    .content {
+      padding: 36px 48px 80px;
+      max-width: 980px;
+      min-width: 0;
+    }
+
+    .hero-header {
+      padding-bottom: 28px;
+      margin-bottom: 32px;
+      border-bottom: 2px solid var(--border-strong);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+    }
+
+    h1 {
+      font-size: clamp(24px, 3vw, 32px);
+      line-height: 1.2;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-lead {
+      font-size: 16px;
+      color: var(--ink-secondary);
+      max-width: 74ch;
+      margin: 0;
+    }
+
+    /* Sections */
+    .manual-section {
+      padding-top: 28px;
+      margin-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    .manual-section.hidden-by-filter {
+      display: none;
+    }
+
+    .section-header-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .section-title-wrap {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+    }
+
+    .sec-number {
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: var(--chip-bg);
+      color: var(--chip-fg);
+    }
+
+    h2 {
+      font-size: 22px;
+      line-height: 1.28;
+      margin: 0;
+      letter-spacing: -0.015em;
+    }
+
+    .role-projection-tag {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      color: var(--ink-secondary);
+    }
+
+    h3 {
+      font-size: 17px;
+      line-height: 1.35;
+      margin: 26px 0 10px;
+      color: var(--ink);
+    }
+
+    h4 {
+      font-size: 14.5px;
+      margin: 18px 0 8px;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      max-width: 76ch;
+    }
+
+    ul, ol {
+      margin: 0 0 16px;
+      padding-left: 22px;
+      max-width: 76ch;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li > ul, li > ol {
+      margin-top: 6px;
+      margin-bottom: 6px;
+    }
+
+    /* Tactile UI Button & Badge Representation */
+    .ui-btn {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 5px;
+      background: var(--chip-bg);
+      color: var(--chip-fg);
+      font-family: var(--font-sans);
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.45;
+      vertical-align: baseline;
+    }
+
+    .ui-tab {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 5px;
+      background: var(--chip-outline-bg);
+      color: var(--chip-outline-fg);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      background: var(--code-bg);
+      padding: 2px 6px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+
+    .badge-ok, .badge-warn, .badge-sos, .badge-and {
+      display: inline-block;
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.02em;
+    }
+
+    .badge-ok {
+      background: var(--ok-bg);
+      color: var(--ok-fg);
+      border: 1px solid var(--ok-border);
+    }
+
+    .badge-warn {
+      background: var(--warn-bg);
+      color: var(--warn-fg);
+      border: 1px solid var(--warn-border);
+    }
+
+    .badge-sos {
+      background: var(--sos-bg);
+      color: var(--sos-fg);
+      border: 1px solid var(--sos-border);
+    }
+
+    .badge-and {
+      background: var(--and-bg);
+      color: var(--and-fg);
+      border: 1px solid var(--and-border);
+      font-family: var(--font-mono);
+    }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 22px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--bg-elevated);
+      color: var(--ink);
+      font-weight: 700;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Callouts & Live Exercises */
+    .callout {
+      margin: 16px 0 20px;
+      padding: 14px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+      max-width: 78ch;
+    }
+
+    .callout-title {
+      font-weight: 700;
+      font-size: 13.5px;
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .exercise-card {
+      margin: 22px 0 10px;
+      padding: 16px 18px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--exercise-bg);
+      max-width: 78ch;
+    }
+
+    .exercise-header {
+      font-weight: 800;
+      font-size: 14px;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Flow Strip */
+    .flow-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 10px;
+      margin: 16px 0 20px;
+    }
+
+    .flow-step {
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg-subtle);
+    }
+
+    .flow-step-num {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--ink-muted);
+      margin-bottom: 4px;
+    }
+
+    .flow-step-title {
+      font-weight: 700;
+      font-size: 13.5px;
+      margin-bottom: 4px;
+    }
+
+    .flow-step-desc {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      margin: 0;
+    }
+
+    .doc-footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Responsive Mobile / Tablet Drawer */
+    .sidebar-backdrop {
+      display: none;
+    }
+
+    @media (max-width: 960px) {
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+      .workspace-shell {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        position: fixed;
+        left: 0;
+        top: var(--topbar-h);
+        width: min(320px, 86vw);
+        z-index: 50;
+        transform: translateX(-105%);
+        transition: transform 180ms ease;
+        box-shadow: 0 14px 34px rgba(0, 0, 0, 0.22);
+      }
+      .sidebar.open {
+        transform: translateX(0);
+      }
+      .sidebar-backdrop.open {
+        display: block;
+        position: fixed;
+        inset: var(--topbar-h) 0 0 0;
+        background: rgba(0, 0, 0, 0.45);
+        z-index: 45;
+      }
+      .content {
+        padding: 24px 18px 64px;
+      }
+      .hide-mobile {
+        display: none;
+      }
+    }
+
+    /* Clean Print-to-PDF Styling */
+    @media print {
+      @page {
+        size: A4;
+        margin: 13mm 15mm;
+      }
+      html, body {
+        background: #ffffff !important;
+        color: #09090b !important;
+        font-size: 10.5pt;
+        line-height: 1.48;
+      }
+      .topbar,
+      .sidebar,
+      .sidebar-backdrop {
+        display: none !important;
+      }
+      .workspace-shell {
+        display: block !important;
+        max-width: 100% !important;
+      }
+      .content {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+      .manual-section {
+        display: block !important;
+        page-break-inside: auto;
+        margin-top: 18pt;
+        padding-top: 14pt;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+        break-after: avoid;
+      }
+      .exercise-card,
+      .callout,
+      .flow-strip,
+      tr {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+      .ui-btn {
+        background: #18181b !important;
+        color: #ffffff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      th, .sec-number, .brand-mark, .badge-ok, .badge-warn, .badge-sos, .badge-and {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      a {
+        color: inherit !important;
+        text-decoration: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Top Presenter Controls -->
+  <header class="topbar">
+    <div class="topbar-brand">
+      <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Toggle section index">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+      <span class="brand-mark"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0ic213LWxvZ28iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiPgogICAgICAgIDxkZWZzPgogICAgICAgICAgPGZpbHRlciBpZD0ic29mdERlcHRoIiB4PSItMTIlIiB5PSItMTIlIiB3aWR0aD0iMTI0JSIgaGVpZ2h0PSIxMjQlIj4KICAgICAgICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjUiIHN0ZERldmlhdGlvbj0iNCIgZmxvb2QtY29sb3I9IiMwMDAwMDAiIGZsb29kLW9wYWNpdHk9IjAuNCIvPgogICAgICAgICAgPC9maWx0ZXI+CiAgICAgICAgPC9kZWZzPgoKICAgICAgICA8IS0tIE1hc3RlciBHcm91cCBDZW50ZXJlZCBWZXJ0aWNhbGx5IChQcmVzZXJ2ZXMgMTAwJSBvZiBWMiBSZWxhdGl2ZSBDb29yZGluYXRlcykgLS0+CiAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwgNDIpIj4KCiAgICAgICAgICA8IS0tID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PSAtLT4KICAgICAgICAgIDwhLS0gTEFZRVIgMTogT1BFTiBCUklFRkNBU0UgQkFDSyBMSUQgJiBIQU5ETEUgKEVYQUNUIFYyIEdFT01FVFJZKSAgIC0tPgogICAgICAgICAgPCEtLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gLS0+CiAgICAgICAgICA8ZyBpZD0iYnJpZWZjYXNlLWJhY2siPgogICAgICAgICAgICA8IS0tIE1pbmltYWxpc3QgQnJpZWZjYXNlIFRvcCBIYW5kbGUgLS0+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0yMTQgMTc2IFYxNTIgQzIxNCAxNDAgMjIzIDEzMiAyMzUgMTMyIEgyNzcgQzI4OSAxMzIgMjk4IDE0MCAyOTggMTUyIFYxNzYiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0yMTQgMTc2IFYxNTIgQzIxNCAxNDAgMjIzIDEzMiAyMzUgMTMyIEgyNzcgQzI4OSAxMzIgMjk4IDE0MCAyOTggMTUyIFYxNzYiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gT3BlbiBUaWx0ZWQgQmFjayBMaWQgLS0+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMzggMTc0IEMxMzggMTY0IDE0NiAxNTYgMTU2IDE1NiBIMzU2IEMzNjYgMTU2IDM3NCAxNjQgMzc0IDE3NCBMMzk0IDIzNiBIMTE4IEwxMzggMTc0IFoiIGZpbGw9IiMwOTA5MEIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gUmVjZXNzZWQgRGFyayBJbnRlcmlvciBNb3V0aCBvZiB0aGUgT3BlbiBCYWcgLS0+CiAgICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMTMwLDIzNCAxNTAsMTc0IDM2MiwxNzQgMzgyLDIzNCIgZmlsbD0iIzI3MjcyQSIgc3Ryb2tlPSIjNTI1MjVCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gSW5uZXIgU2lkZSBHdXNzZXRzIC0tPgogICAgICAgICAgICA8cG9seWdvbiBwb2ludHM9IjExOCwyMzYgMTM4LDE3NCAxNTAsMTkyIDEzNCwyMzYiIGZpbGw9IiM1MjUyNUIiLz4KICAgICAgICAgICAgPHBvbHlnb24gcG9pbnRzPSIzOTQsMjM2IDM3NCwxNzQgMzYyLDE5MiAzNzgsMjM2IiBmaWxsPSIjNTI1MjVCIi8+CiAgICAgICAgICA8L2c+CgogICAgICAgICAgPCEtLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gLS0+CiAgICAgICAgICA8IS0tIExBWUVSIDI6IENBU0NBRElORyBJQ09OUyAoRVhBQ1QgVjIgUE9TSVRJT05TICsgSE9VUkdMQVNTKSAgICAgICAtLT4KICAgICAgICAgIDwhLS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IC0tPgogICAgICAgICAgPGcgaWQ9ImZhbGxpbmctaWNvbnMiIGZpbHRlcj0idXJsKCNzb2Z0RGVwdGgpIj4KCiAgICAgICAgICAgIDwhLS0gQURERUQgSVRFTTogSE9VUkdMQVNTIChEcm9wcGluZyBjbGVhbmx5IGluIHRoZSB1cHBlci1jZW50ZXIgcG9ja2V0KSAtLT4KICAgICAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjIyLCA0Nikgcm90YXRlKDkpIj4KICAgICAgICAgICAgICA8IS0tIDNEIElzb21ldHJpYyBTaWRlIEVkZ2UgKFNsYXRlKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSItNCIgeT0iNSIgd2lkdGg9IjU2IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gQ3Jpc3AgV2hpdGUgVGlsZSBGYWNlIC0tPgogICAgICAgICAgICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI1NiIgaGVpZ2h0PSI2NCIgcng9IjEzIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgICAgPCEtLSBIb3VyZ2xhc3MgVG9wICYgQm90dG9tIEZyYW1lIEJhcnMgLS0+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjE0IiB5MT0iMTMiIHgyPSI0MiIgeTI9IjEzIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjE0IiB5MT0iNTEiIHgyPSI0MiIgeTI9IjUxIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgICAgPCEtLSBIb3VyZ2xhc3MgR2xhc3MgQ2hhbWJlcnMgLS0+CiAgICAgICAgICAgICAgPHBhdGggZD0iTTE3IDEzIEMxNyAyMyAyOCAyOCAyOCAzMiBDMjggMzYgMTcgNDEgMTcgNTEgSDM5IEMzOSA0MSAyOCAzNiAyOCAzMiBDMjggMjggMzkgMjMgMzkgMTMgWiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8IS0tIFRyaWNrbGluZyBTYW5kIC0tPgogICAgICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMjEsMjAgMzUsMjAgMjgsMjgiIGZpbGw9IiMwOTA5MEIiLz4KICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIyOCIgY3k9IjM3IiByPSIxLjYiIGZpbGw9IiMwOTA5MEIiLz4KICAgICAgICAgICAgICA8cGF0aCBkPSJNMjAgNDkgQzIzIDQzIDMzIDQzIDM2IDQ5IFoiIGZpbGw9IiMwOTA5MEIiLz4KICAgICAgICAgICAgPC9nPgoKICAgICAgICAgICAgPCEtLSAxLiBVUFBFUi1MRUZUIFRVTUJMSU5HIElDT046IFRBU0tTIChFeGFjdCBWMiBQb3NpdGlvbjogMTM2LCA5NCwgcm90IC0yMikgLS0+CiAgICAgICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzNiwgOTQpIHJvdGF0ZSgtMjIpIj4KICAgICAgICAgICAgICA8IS0tIDNEIElzb21ldHJpYyBTaWRlIEVkZ2UgKFNsYXRlKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSItNCIgeT0iNSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gQ3Jpc3AgV2hpdGUgVGlsZSBGYWNlIC0tPgogICAgICAgICAgICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgICAgPCEtLSBCb2xkIEJsYWNrIENoZWNrbWFyayAtLT4KICAgICAgICAgICAgICA8cGF0aCBkPSJNMTcgMzEgTDI2IDQwIEw0NCAyMCIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgICAgICAgICA8L2c+CgogICAgICAgICAgICA8IS0tIDIuIFVQUEVSLVJJR0hUIFRVTUJMSU5HIElDT046IENPTU1VTklDQVRJT04gKEV4YWN0IFYyIFBvc2l0aW9uOiAyOTgsIDc4LCByb3QgMTkpIC0tPgogICAgICAgICAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTgsIDc4KSByb3RhdGUoMTkpIj4KICAgICAgICAgICAgICA8IS0tIDNEIElzb21ldHJpYyBTaWRlIEVkZ2UgKFNsYXRlKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSI0IiB5PSI1IiB3aWR0aD0iNjQiIGhlaWdodD0iNTQiIHJ4PSIxNCIgZmlsbD0iIzUyNTI1QiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgICAgICAgICAgIDwhLS0gTWFpbiBEYXJrIENoYXJjb2FsIEJ1YmJsZSBGYWNlIChSZXN0b3JlZCBmcm9tIFYyKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNjQiIGhlaWdodD0iNTQiIHJ4PSIxNCIgZmlsbD0iIzA5MDkwQiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMuNSIvPgogICAgICAgICAgICAgIDwhLS0gU3BlZWNoIFRhaWwgUG9pbnRpbmcgRG93biBJbnRvIHRoZSBCYWcgLS0+CiAgICAgICAgICAgICAgPHBvbHlnb24gcG9pbnRzPSIxNiw1MiAxMCw2NiAyOCw1MiIgZmlsbD0iIzA5MDkwQiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8bGluZSB4MT0iMTUiIHkxPSI1MiIgeDI9IjI3IiB5Mj0iNTIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgICAgICAgICAgICAgPCEtLSBNaW5pbWFsaXN0IFdoaXRlIE1lc3NhZ2UgRG90cyAtLT4KICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjI3IiByPSI0IiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNyIgcj0iNCIgZmlsbD0iI0ZGRkZGRiIvPgogICAgICAgICAgICAgIDxjaXJjbGUgY3g9IjQ0IiBjeT0iMjciIHI9IjQiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgICAgICAgPC9nPgoKICAgICAgICAgICAgPCEtLSAzLiBMT1dFUi1MRUZUIFNVQk1FUkdJTkcgSUNPTjogRklMRVMgKEV4YWN0IFYyIFBvc2l0aW9uOiAxODgsIDE0Niwgcm90IC0xNCkgLS0+CiAgICAgICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4OCwgMTQ2KSByb3RhdGUoLTE0KSI+CiAgICAgICAgICAgICAgPCEtLSBEb2N1bWVudCBTaGFkb3cgU3RhY2sgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iLTUiIHk9IjUiIHdpZHRoPSI2MiIgaGVpZ2h0PSI3OCIgcng9IjkiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gRG9jdW1lbnQgU2hlZXQgKEJvdHRvbSBoYWxmIHR1Y2tlZCBiZWhpbmQgTGF5ZXIgMyBGcm9udCBXYWxsKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNjIiIGhlaWdodD0iNzgiIHJ4PSI5IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgICAgPCEtLSBGb2xkZWQgQ29ybmVyIEFjY2VudCAtLT4KICAgICAgICAgICAgICA8cG9seWdvbiBwb2ludHM9IjQ0LDAgNjIsMTggNDQsMTgiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8IS0tIE1pbmltYWxpc3QgVGV4dCBCYXJzIC0tPgogICAgICAgICAgICAgIDxsaW5lIHgxPSIxMyIgeTE9IjI2IiB4Mj0iMzUiIHkyPSIyNiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjQuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjEzIiB5MT0iMzkiIHgyPSI0OCIgeTI9IjM5IiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICAgICAgICA8bGluZSB4MT0iMTMiIHkxPSI1MiIgeDI9IjQyIiB5Mj0iNTIiIHN0cm9rZT0iIzUyNTI1QiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICAgICAgICA8L2c+CgogICAgICAgICAgICA8IS0tIDQuIExPV0VSLVJJR0hUIFNVQk1FUkdJTkcgSUNPTjogQkFOSyBDT0lOIChFeGFjdCBWMiBTbG90OiAyNjIsIDEzOCwgcm90IDI0KSAtLT4KICAgICAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYyLCAxMzgpIHJvdGF0ZSgyNCkiPgogICAgICAgICAgICAgIDwhLS0gM0QgQ29pbiBSaW0gRXh0cnVzaW9uIChTbGF0ZSBHcmV5IC0gRXhhY3QgVjIgcj0zNCBzaXplKSAtLT4KICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIzOCIgY3k9IjM5IiByPSIzNCIgZmlsbD0iIzUyNTI1QiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gQ29pbiBGYWNlIChPYnNpZGlhbiBCbGFjayB3aXRoIENyaXNwIFdoaXRlIFJpbSkgLS0+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzQiIGN5PSIzNCIgcj0iMzQiIGZpbGw9IiMwOTA5MEIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1pbGxlZCBJbm5lciBDb2luIFJpbmcgLS0+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzQiIGN5PSIzNCIgcj0iMjcuNSIgc3Ryb2tlPSIjNTI1MjVCIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCAyLjUiLz4KCiAgICAgICAgICAgICAgPCEtLSBDTEFTU0lDIFBJTExBUkVEIEJBTksgQlVJTERJTkcgRU1CTEVNIFNUQU1QRUQgT04gVEhFIENPSU4gLS0+CiAgICAgICAgICAgICAgPCEtLSBCYW5rIFBlZGltZW50IChUcmlhbmd1bGFyIFJvb2YpIC0tPgogICAgICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMzQsMTQgMTcsMjQgNTEsMjQiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8IS0tIEFyY2hpdHJhdmUgQmFyIFVuZGVyIFJvb2YgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMTkiIHk9IjI1LjUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIzIiByeD0iMSIgZmlsbD0iI0ZGRkZGRiIvPgogICAgICAgICAgICAgIDwhLS0gMyBDbGFzc2ljIEJhbmsgQ29sdW1ucyAvIFBpbGxhcnMgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMjEuNSIgeT0iMzAiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNSIgcng9IjAuOCIgZmlsbD0iI0ZGRkZGRiIvPgogICAgICAgICAgICAgIDxyZWN0IHg9IjMxLjkiIHk9IjMwIiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjEyLjUiIHJ4PSIwLjgiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgICAgICAgICA8cmVjdCB4PSI0Mi4zIiB5PSIzMCIgd2lkdGg9IjQuMiIgaGVpZ2h0PSIxMi41IiByeD0iMC44IiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgICAgICAgICAgPCEtLSBCYW5rIEZvdW5kYXRpb24gU3RlcHMgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMTkiIHk9IjQ0IiB3aWR0aD0iMzAiIGhlaWdodD0iMyIgcng9IjEiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgICAgICAgICA8cmVjdCB4PSIxNiIgeT0iNDgiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzLjIiIHJ4PSIxIiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgICAgICAgIDwvZz4KCiAgICAgICAgICA8L2c+CgogICAgICAgICAgPCEtLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gLS0+CiAgICAgICAgICA8IS0tIExBWUVSIDM6IEJSSUVGQ0FTRSBGUk9OVCBXQUxMIChFWEFDVCBWMiBHRU9NRVRSWSAmIE9DQ0xVU0lPTikgICAtLT4KICAgICAgICAgIDwhLS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IC0tPgogICAgICAgICAgPGcgaWQ9ImJyaWVmY2FzZS1mcm9udCIgZmlsdGVyPSJ1cmwoI3NvZnREZXB0aCkiPgogICAgICAgICAgICA8IS0tIE1haW4gQnJpZWZjYXNlIEZyb250IEJvZHkgLS0+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMTIgMjI0IEg0MDAgTDM4NCAzNTIgQzM4MiAzNjUgMzcxIDM3NCAzNTggMzc0IEgxNTQgQzE0MSAzNzQgMTMwIDM2NSAxMjggMzUyIEwxMTIgMjI0IFoiIGZpbGw9IiMwOTA5MEIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gU3VidGxlIEFyY2hpdGVjdHVyYWwgRnJvbnQgUG9ja2V0IFBhbmVsIC0tPgogICAgICAgICAgICA8cGF0aCBkPSJNMTE2IDIyNiBIMzk2IEwzODcgMjg0IEMzODUgMjk0IDM3NiAzMDAgMzY2IDMwMCBIMTQ2IEMxMzYgMzAwIDEyNyAyOTQgMTI1IDI4NCBMMTE2IDIyNiBaIiBmaWxsPSIjMjcyNzJBIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgoKICAgICAgICAgICAgPCEtLSBUb3AgUmltIEhpZ2hsaWdodCBMaXAgLS0+CiAgICAgICAgICAgIDxsaW5lIHgxPSIxMTQiIHkxPSIyMjQiIHgyPSIzOTgiIHkyPSIyMjQiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gTWluaW1hbGlzdCBNb25vY2hyb21lIENsYXNwcyAvIExhdGNoZXMgLS0+CiAgICAgICAgICAgIDxyZWN0IHg9IjE3MiIgeT0iMjgyIiB3aWR0aD0iMjQiIGhlaWdodD0iMzQiIHJ4PSI1IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgIDxsaW5lIHgxPSIxNzgiIHkxPSIyOTkiIHgyPSIxOTAiIHkyPSIyOTkiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICAgICAgICAgIDxyZWN0IHg9IjMxNiIgeT0iMjgyIiB3aWR0aD0iMjQiIGhlaWdodD0iMzQiIHJ4PSI1IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgIDxsaW5lIHgxPSIzMjIiIHkxPSIyOTkiIHgyPSIzMzQiIHkyPSIyOTkiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICAgIDwvZz4KCiAgICAgICAgPC9nPgogICAgICA8L3N2Zz4=" alt="Show My Work" /></span>
+      <div class="brand-titles">
+        <div class="brand-title">Show My Work — Live Onboarding &amp; Complete User Manual</div>
+        <div class="brand-sub">Show My Work • Build <code>recursive-v2.6</code> • Offline-Ready Presenter Edition</div>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <button class="ctrl-btn hide-mobile" id="prevSecBtn" type="button" title="Previous section (Left Arrow)">Prev</button>
+      <button class="ctrl-btn hide-mobile" id="nextSecBtn" type="button" title="Next section (Right Arrow)">Next</button>
+      <button class="ctrl-btn" id="themeToggleBtn" type="button" title="Switch Light / Dark projector theme">Dark Mode</button>
+      <button class="ctrl-btn ctrl-btn-primary" id="printPdfBtn" type="button" title="Print or Save as PDF">Print / PDF</button>
+    </div>
+  </header>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <div class="workspace-shell">
+    <!-- Sticky Clickable Sidebar Index -->
+    <aside class="sidebar" id="sidebarNav" aria-label="Manual section index">
+      <div class="sidebar-search">
+        <input type="search" id="sectionSearchInput" placeholder="Filter sections or buttons..." aria-label="Filter sections or buttons" />
+        <span class="sidebar-search-hint">/</span>
+      </div>
+
+      <div class="progress-box">
+        <div class="progress-row">
+          <span>Live Training Progress</span>
+          <span id="progressCountLabel">0 / 10</span>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progressBarFill"></div>
+        </div>
+      </div>
+
+      <ul class="nav-list" id="tocList">
+        <li class="nav-item">
+          <a class="nav-link active" href="#master-index"><span class="nav-num">IDX</span><span>Master Index &amp; Schedule</span></a>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="00" title="Mark module 00 taught" />
+            <a class="nav-link" href="#sec-00"><span class="nav-num">00</span><span>Instructor Run-of-Show</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-00-1">Pre-Session Setup</a></li>
+            <li><a href="#sec-00-2">125-Min Teaching Sequence</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="01" title="Mark module 01 taught" />
+            <a class="nav-link" href="#sec-01"><span class="nav-num">01</span><span>Onboarding, Join Code &amp; Security</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-01-1">Web vs. Android Install</a></li>
+            <li><a href="#sec-01-2">6-Char Company Code Signup</a></li>
+            <li><a href="#sec-01-3">Approval, Terms &amp; 4 Sensors</a></li>
+            <li><a href="#sec-01-4">2FA, Biometrics &amp; Wallet PIN</a></li>
+            <li><a href="#sec-01-5">Role Interaction Matrix</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="02" title="Mark module 02 taught" />
+            <a class="nav-link" href="#sec-02"><span class="nav-num">02</span><span>Navigation &amp; Customization</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-02-1">Overview Dashboard KPIs</a></li>
+            <li><a href="#sec-02-2">Bottom Bar &amp; Global ≡ Drawer</a></li>
+            <li><a href="#sec-02-3">Notifications &amp; Deep-Links</a></li>
+            <li><a href="#sec-02-4">Themes, Simple/Advanced &amp; Compact</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="03" title="Mark module 03 taught" />
+            <a class="nav-link" href="#sec-03"><span class="nav-num">03</span><span>Teams, Sites &amp; Show My Task</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-03-1">Creating Teams &amp; Roster</a></li>
+            <li><a href="#sec-03-2">Pinning Operational Map Sites</a></li>
+            <li><a href="#sec-03-3">Dispatching Individual vs. Team</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="04" title="Mark module 04 taught" />
+            <a class="nav-link" href="#sec-04"><span class="nav-num">04</span><span>Field Execution &amp; Forensic Proof</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-04-1">Dispatch Alarm &amp; In Progress</a></li>
+            <li><a href="#sec-04-2">Hardware GPS Check-In</a></li>
+            <li><a href="#sec-04-3">Hardened Camera &amp; Video HUD</a></li>
+            <li><a href="#sec-04-4">Forensic Watermark Inspector</a></li>
+            <li><a href="#sec-04-5">Authorized Media Cleanup</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="05" title="Mark module 05 taught" />
+            <a class="nav-link" href="#sec-05"><span class="nav-num">05</span><span>Task Chats &amp; Communications</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-05-1">Task Chat vs. Comms Tabs</a></li>
+            <li><a href="#sec-05-2">Role Headers, Quotes &amp; Voice</a></li>
+            <li><a href="#sec-05-3">Weak-Network Offline Queue</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="06" title="Mark module 06 taught" />
+            <a class="nav-link" href="#sec-06"><span class="nav-num">06</span><span>Live Map, Telemetry &amp; SOS</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-06-1">Standard / Satellite / Terrain</a></li>
+            <li><a href="#sec-06-2">Health &amp; Telemetry Check-Ins</a></li>
+            <li><a href="#sec-06-3">Triggering &amp; Resolving SOS</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="07" title="Mark module 07 taught" />
+            <a class="nav-link" href="#sec-07"><span class="nav-num">07</span><span>Library (Sheets, Records, Forms, Vault)</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-07-1">Right-Side Library App Switcher</a></li>
+            <li><a href="#sec-07-2">Masterfiles in Show My Sheets</a></li>
+            <li><a href="#sec-07-3">Show My Records &amp; + AND Filters</a></li>
+            <li><a href="#sec-07-4">Show My Forms &amp; Safe Delete</a></li>
+            <li><a href="#sec-07-5">Docs, Document Vault &amp; Pivots</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="08" title="Mark module 08 taught" />
+            <a class="nav-link" href="#sec-08"><span class="nav-num">08</span><span>Corporate Bank Portal Wallet</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-08-1">Bank Portal Mode &amp; ⚙ Settings</a></li>
+            <li><a href="#sec-08-2">Staff Submitting Payout Requests</a></li>
+            <li><a href="#sec-08-3">1-Tap Copy, Token Pay &amp; Vault PDF</a></li>
+          </ul>
+        </li>
+        <li>
+          <div class="nav-item">
+            <input class="stage-check" type="checkbox" data-stage="09" title="Mark module 09 taught" />
+            <a class="nav-link" href="#sec-09"><span class="nav-num">09</span><span>Troubleshooting &amp; Field FAQ</span></a>
+          </div>
+          <ul class="subnav-list">
+            <li><a href="#sec-09-1">Slow / Offline Sync Queue</a></li>
+            <li><a href="#sec-09-2">Browser &amp; Phone GPS Fixes</a></li>
+            <li><a href="#sec-09-3">Switching Wallet Modes Safely</a></li>
+          </ul>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Main Presenter & Staff Reference Content -->
+    <main class="content" id="mainContent">
+
+      <div class="hero-header" id="master-index">
+        <div class="hero-meta">
+          <span class="meta-pill">Show My Work Enterprise</span>
+          <span class="meta-pill">Build: <code>recursive-v2.6</code></span>
+          <span class="meta-pill">Web: <code>https://showmywork.xyz/app/</code></span>
+          <span class="meta-pill">Android APK: <code>https://showmywork.xyz/download</code></span>
+        </div>
+        <div class="hero-brand-row"><span class="brand-mark"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0ic213LWxvZ28iIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiPgogICAgICAgIDxkZWZzPgogICAgICAgICAgPGZpbHRlciBpZD0ic29mdERlcHRoIiB4PSItMTIlIiB5PSItMTIlIiB3aWR0aD0iMTI0JSIgaGVpZ2h0PSIxMjQlIj4KICAgICAgICAgICAgPGZlRHJvcFNoYWRvdyBkeD0iMCIgZHk9IjUiIHN0ZERldmlhdGlvbj0iNCIgZmxvb2QtY29sb3I9IiMwMDAwMDAiIGZsb29kLW9wYWNpdHk9IjAuNCIvPgogICAgICAgICAgPC9maWx0ZXI+CiAgICAgICAgPC9kZWZzPgoKICAgICAgICA8IS0tIE1hc3RlciBHcm91cCBDZW50ZXJlZCBWZXJ0aWNhbGx5IChQcmVzZXJ2ZXMgMTAwJSBvZiBWMiBSZWxhdGl2ZSBDb29yZGluYXRlcykgLS0+CiAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCwgNDIpIj4KCiAgICAgICAgICA8IS0tID09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PSAtLT4KICAgICAgICAgIDwhLS0gTEFZRVIgMTogT1BFTiBCUklFRkNBU0UgQkFDSyBMSUQgJiBIQU5ETEUgKEVYQUNUIFYyIEdFT01FVFJZKSAgIC0tPgogICAgICAgICAgPCEtLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gLS0+CiAgICAgICAgICA8ZyBpZD0iYnJpZWZjYXNlLWJhY2siPgogICAgICAgICAgICA8IS0tIE1pbmltYWxpc3QgQnJpZWZjYXNlIFRvcCBIYW5kbGUgLS0+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0yMTQgMTc2IFYxNTIgQzIxNCAxNDAgMjIzIDEzMiAyMzUgMTMyIEgyNzcgQzI4OSAxMzIgMjk4IDE0MCAyOTggMTUyIFYxNzYiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxMCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0yMTQgMTc2IFYxNTIgQzIxNCAxNDAgMjIzIDEzMiAyMzUgMTMyIEgyNzcgQzI4OSAxMzIgMjk4IDE0MCAyOTggMTUyIFYxNzYiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gT3BlbiBUaWx0ZWQgQmFjayBMaWQgLS0+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMzggMTc0IEMxMzggMTY0IDE0NiAxNTYgMTU2IDE1NiBIMzU2IEMzNjYgMTU2IDM3NCAxNjQgMzc0IDE3NCBMMzk0IDIzNiBIMTE4IEwxMzggMTc0IFoiIGZpbGw9IiMwOTA5MEIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gUmVjZXNzZWQgRGFyayBJbnRlcmlvciBNb3V0aCBvZiB0aGUgT3BlbiBCYWcgLS0+CiAgICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMTMwLDIzNCAxNTAsMTc0IDM2MiwxNzQgMzgyLDIzNCIgZmlsbD0iIzI3MjcyQSIgc3Ryb2tlPSIjNTI1MjVCIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gSW5uZXIgU2lkZSBHdXNzZXRzIC0tPgogICAgICAgICAgICA8cG9seWdvbiBwb2ludHM9IjExOCwyMzYgMTM4LDE3NCAxNTAsMTkyIDEzNCwyMzYiIGZpbGw9IiM1MjUyNUIiLz4KICAgICAgICAgICAgPHBvbHlnb24gcG9pbnRzPSIzOTQsMjM2IDM3NCwxNzQgMzYyLDE5MiAzNzgsMjM2IiBmaWxsPSIjNTI1MjVCIi8+CiAgICAgICAgICA8L2c+CgogICAgICAgICAgPCEtLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gLS0+CiAgICAgICAgICA8IS0tIExBWUVSIDI6IENBU0NBRElORyBJQ09OUyAoRVhBQ1QgVjIgUE9TSVRJT05TICsgSE9VUkdMQVNTKSAgICAgICAtLT4KICAgICAgICAgIDwhLS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IC0tPgogICAgICAgICAgPGcgaWQ9ImZhbGxpbmctaWNvbnMiIGZpbHRlcj0idXJsKCNzb2Z0RGVwdGgpIj4KCiAgICAgICAgICAgIDwhLS0gQURERUQgSVRFTTogSE9VUkdMQVNTIChEcm9wcGluZyBjbGVhbmx5IGluIHRoZSB1cHBlci1jZW50ZXIgcG9ja2V0KSAtLT4KICAgICAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjIyLCA0Nikgcm90YXRlKDkpIj4KICAgICAgICAgICAgICA8IS0tIDNEIElzb21ldHJpYyBTaWRlIEVkZ2UgKFNsYXRlKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSItNCIgeT0iNSIgd2lkdGg9IjU2IiBoZWlnaHQ9IjY0IiByeD0iMTMiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gQ3Jpc3AgV2hpdGUgVGlsZSBGYWNlIC0tPgogICAgICAgICAgICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI1NiIgaGVpZ2h0PSI2NCIgcng9IjEzIiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgICAgPCEtLSBIb3VyZ2xhc3MgVG9wICYgQm90dG9tIEZyYW1lIEJhcnMgLS0+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjE0IiB5MT0iMTMiIHgyPSI0MiIgeTI9IjEzIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjE0IiB5MT0iNTEiIHgyPSI0MiIgeTI9IjUxIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgICAgPCEtLSBIb3VyZ2xhc3MgR2xhc3MgQ2hhbWJlcnMgLS0+CiAgICAgICAgICAgICAgPHBhdGggZD0iTTE3IDEzIEMxNyAyMyAyOCAyOCAyOCAzMiBDMjggMzYgMTcgNDEgMTcgNTEgSDM5IEMzOSA0MSAyOCAzNiAyOCAzMiBDMjggMjggMzkgMjMgMzkgMTMgWiIgZmlsbD0iI0ZGRkZGRiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8IS0tIFRyaWNrbGluZyBTYW5kIC0tPgogICAgICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMjEsMjAgMzUsMjAgMjgsMjgiIGZpbGw9IiMwOTA5MEIiLz4KICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIyOCIgY3k9IjM3IiByPSIxLjYiIGZpbGw9IiMwOTA5MEIiLz4KICAgICAgICAgICAgICA8cGF0aCBkPSJNMjAgNDkgQzIzIDQzIDMzIDQzIDM2IDQ5IFoiIGZpbGw9IiMwOTA5MEIiLz4KICAgICAgICAgICAgPC9nPgoKICAgICAgICAgICAgPCEtLSAxLiBVUFBFUi1MRUZUIFRVTUJMSU5HIElDT046IFRBU0tTIChFeGFjdCBWMiBQb3NpdGlvbjogMTM2LCA5NCwgcm90IC0yMikgLS0+CiAgICAgICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzNiwgOTQpIHJvdGF0ZSgtMjIpIj4KICAgICAgICAgICAgICA8IS0tIDNEIElzb21ldHJpYyBTaWRlIEVkZ2UgKFNsYXRlKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSItNCIgeT0iNSIgd2lkdGg9IjYwIiBoZWlnaHQ9IjYwIiByeD0iMTQiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gQ3Jpc3AgV2hpdGUgVGlsZSBGYWNlIC0tPgogICAgICAgICAgICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcng9IjE0IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgICAgPCEtLSBCb2xkIEJsYWNrIENoZWNrbWFyayAtLT4KICAgICAgICAgICAgICA8cGF0aCBkPSJNMTcgMzEgTDI2IDQwIEw0NCAyMCIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgogICAgICAgICAgICA8L2c+CgogICAgICAgICAgICA8IS0tIDIuIFVQUEVSLVJJR0hUIFRVTUJMSU5HIElDT046IENPTU1VTklDQVRJT04gKEV4YWN0IFYyIFBvc2l0aW9uOiAyOTgsIDc4LCByb3QgMTkpIC0tPgogICAgICAgICAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTgsIDc4KSByb3RhdGUoMTkpIj4KICAgICAgICAgICAgICA8IS0tIDNEIElzb21ldHJpYyBTaWRlIEVkZ2UgKFNsYXRlKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSI0IiB5PSI1IiB3aWR0aD0iNjQiIGhlaWdodD0iNTQiIHJ4PSIxNCIgZmlsbD0iIzUyNTI1QiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgICAgICAgICAgIDwhLS0gTWFpbiBEYXJrIENoYXJjb2FsIEJ1YmJsZSBGYWNlIChSZXN0b3JlZCBmcm9tIFYyKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNjQiIGhlaWdodD0iNTQiIHJ4PSIxNCIgZmlsbD0iIzA5MDkwQiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMuNSIvPgogICAgICAgICAgICAgIDwhLS0gU3BlZWNoIFRhaWwgUG9pbnRpbmcgRG93biBJbnRvIHRoZSBCYWcgLS0+CiAgICAgICAgICAgICAgPHBvbHlnb24gcG9pbnRzPSIxNiw1MiAxMCw2NiAyOCw1MiIgZmlsbD0iIzA5MDkwQiIgc3Ryb2tlPSIjRkZGRkZGIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8bGluZSB4MT0iMTUiIHkxPSI1MiIgeDI9IjI3IiB5Mj0iNTIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSI0Ii8+CiAgICAgICAgICAgICAgPCEtLSBNaW5pbWFsaXN0IFdoaXRlIE1lc3NhZ2UgRG90cyAtLT4KICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjI3IiByPSI0IiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNyIgcj0iNCIgZmlsbD0iI0ZGRkZGRiIvPgogICAgICAgICAgICAgIDxjaXJjbGUgY3g9IjQ0IiBjeT0iMjciIHI9IjQiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgICAgICAgPC9nPgoKICAgICAgICAgICAgPCEtLSAzLiBMT1dFUi1MRUZUIFNVQk1FUkdJTkcgSUNPTjogRklMRVMgKEV4YWN0IFYyIFBvc2l0aW9uOiAxODgsIDE0Niwgcm90IC0xNCkgLS0+CiAgICAgICAgICAgIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDE4OCwgMTQ2KSByb3RhdGUoLTE0KSI+CiAgICAgICAgICAgICAgPCEtLSBEb2N1bWVudCBTaGFkb3cgU3RhY2sgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iLTUiIHk9IjUiIHdpZHRoPSI2MiIgaGVpZ2h0PSI3OCIgcng9IjkiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gRG9jdW1lbnQgU2hlZXQgKEJvdHRvbSBoYWxmIHR1Y2tlZCBiZWhpbmQgTGF5ZXIgMyBGcm9udCBXYWxsKSAtLT4KICAgICAgICAgICAgICA8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNjIiIGhlaWdodD0iNzgiIHJ4PSI5IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgICAgPCEtLSBGb2xkZWQgQ29ybmVyIEFjY2VudCAtLT4KICAgICAgICAgICAgICA8cG9seWdvbiBwb2ludHM9IjQ0LDAgNjIsMTggNDQsMTgiIGZpbGw9IiM1MjUyNUIiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIyLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8IS0tIE1pbmltYWxpc3QgVGV4dCBCYXJzIC0tPgogICAgICAgICAgICAgIDxsaW5lIHgxPSIxMyIgeTE9IjI2IiB4Mj0iMzUiIHkyPSIyNiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjQuNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgICAgICAgICAgICAgPGxpbmUgeDE9IjEzIiB5MT0iMzkiIHgyPSI0OCIgeTI9IjM5IiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iNC41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICAgICAgICA8bGluZSB4MT0iMTMiIHkxPSI1MiIgeDI9IjQyIiB5Mj0iNTIiIHN0cm9rZT0iIzUyNTI1QiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogICAgICAgICAgICA8L2c+CgogICAgICAgICAgICA8IS0tIDQuIExPV0VSLVJJR0hUIFNVQk1FUkdJTkcgSUNPTjogQkFOSyBDT0lOIChFeGFjdCBWMiBTbG90OiAyNjIsIDEzOCwgcm90IDI0KSAtLT4KICAgICAgICAgICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjYyLCAxMzgpIHJvdGF0ZSgyNCkiPgogICAgICAgICAgICAgIDwhLS0gM0QgQ29pbiBSaW0gRXh0cnVzaW9uIChTbGF0ZSBHcmV5IC0gRXhhY3QgVjIgcj0zNCBzaXplKSAtLT4KICAgICAgICAgICAgICA8Y2lyY2xlIGN4PSIzOCIgY3k9IjM5IiByPSIzNCIgZmlsbD0iIzUyNTI1QiIgc3Ryb2tlPSIjMDkwOTBCIiBzdHJva2Utd2lkdGg9IjMiLz4KICAgICAgICAgICAgICA8IS0tIE1haW4gQ29pbiBGYWNlIChPYnNpZGlhbiBCbGFjayB3aXRoIENyaXNwIFdoaXRlIFJpbSkgLS0+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzQiIGN5PSIzNCIgcj0iMzQiIGZpbGw9IiMwOTA5MEIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIzLjUiLz4KICAgICAgICAgICAgICA8IS0tIE1pbGxlZCBJbm5lciBDb2luIFJpbmcgLS0+CiAgICAgICAgICAgICAgPGNpcmNsZSBjeD0iMzQiIGN5PSIzNCIgcj0iMjcuNSIgc3Ryb2tlPSIjNTI1MjVCIiBzdHJva2Utd2lkdGg9IjEuOCIgc3Ryb2tlLWRhc2hhcnJheT0iNCAyLjUiLz4KCiAgICAgICAgICAgICAgPCEtLSBDTEFTU0lDIFBJTExBUkVEIEJBTksgQlVJTERJTkcgRU1CTEVNIFNUQU1QRUQgT04gVEhFIENPSU4gLS0+CiAgICAgICAgICAgICAgPCEtLSBCYW5rIFBlZGltZW50IChUcmlhbmd1bGFyIFJvb2YpIC0tPgogICAgICAgICAgICAgIDxwb2x5Z29uIHBvaW50cz0iMzQsMTQgMTcsMjQgNTEsMjQiIGZpbGw9IiNGRkZGRkYiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSIxLjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KICAgICAgICAgICAgICA8IS0tIEFyY2hpdHJhdmUgQmFyIFVuZGVyIFJvb2YgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMTkiIHk9IjI1LjUiIHdpZHRoPSIzMCIgaGVpZ2h0PSIzIiByeD0iMSIgZmlsbD0iI0ZGRkZGRiIvPgogICAgICAgICAgICAgIDwhLS0gMyBDbGFzc2ljIEJhbmsgQ29sdW1ucyAvIFBpbGxhcnMgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMjEuNSIgeT0iMzAiIHdpZHRoPSI0LjIiIGhlaWdodD0iMTIuNSIgcng9IjAuOCIgZmlsbD0iI0ZGRkZGRiIvPgogICAgICAgICAgICAgIDxyZWN0IHg9IjMxLjkiIHk9IjMwIiB3aWR0aD0iNC4yIiBoZWlnaHQ9IjEyLjUiIHJ4PSIwLjgiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgICAgICAgICA8cmVjdCB4PSI0Mi4zIiB5PSIzMCIgd2lkdGg9IjQuMiIgaGVpZ2h0PSIxMi41IiByeD0iMC44IiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgICAgICAgICAgPCEtLSBCYW5rIEZvdW5kYXRpb24gU3RlcHMgLS0+CiAgICAgICAgICAgICAgPHJlY3QgeD0iMTkiIHk9IjQ0IiB3aWR0aD0iMzAiIGhlaWdodD0iMyIgcng9IjEiIGZpbGw9IiNGRkZGRkYiLz4KICAgICAgICAgICAgICA8cmVjdCB4PSIxNiIgeT0iNDgiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzLjIiIHJ4PSIxIiBmaWxsPSIjRkZGRkZGIi8+CiAgICAgICAgICAgIDwvZz4KCiAgICAgICAgICA8L2c+CgogICAgICAgICAgPCEtLSA9PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT0gLS0+CiAgICAgICAgICA8IS0tIExBWUVSIDM6IEJSSUVGQ0FTRSBGUk9OVCBXQUxMIChFWEFDVCBWMiBHRU9NRVRSWSAmIE9DQ0xVU0lPTikgICAtLT4KICAgICAgICAgIDwhLS0gPT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09PT09IC0tPgogICAgICAgICAgPGcgaWQ9ImJyaWVmY2FzZS1mcm9udCIgZmlsdGVyPSJ1cmwoI3NvZnREZXB0aCkiPgogICAgICAgICAgICA8IS0tIE1haW4gQnJpZWZjYXNlIEZyb250IEJvZHkgLS0+CiAgICAgICAgICAgIDxwYXRoIGQ9Ik0xMTIgMjI0IEg0MDAgTDM4NCAzNTIgQzM4MiAzNjUgMzcxIDM3NCAzNTggMzc0IEgxNTQgQzE0MSAzNzQgMTMwIDM2NSAxMjggMzUyIEwxMTIgMjI0IFoiIGZpbGw9IiMwOTA5MEIiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gU3VidGxlIEFyY2hpdGVjdHVyYWwgRnJvbnQgUG9ja2V0IFBhbmVsIC0tPgogICAgICAgICAgICA8cGF0aCBkPSJNMTE2IDIyNiBIMzk2IEwzODcgMjg0IEMzODUgMjk0IDM3NiAzMDAgMzY2IDMwMCBIMTQ2IEMxMzYgMzAwIDEyNyAyOTQgMTI1IDI4NCBMMTE2IDIyNiBaIiBmaWxsPSIjMjcyNzJBIiBzdHJva2U9IiNGRkZGRkYiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPgoKICAgICAgICAgICAgPCEtLSBUb3AgUmltIEhpZ2hsaWdodCBMaXAgLS0+CiAgICAgICAgICAgIDxsaW5lIHgxPSIxMTQiIHkxPSIyMjQiIHgyPSIzOTgiIHkyPSIyMjQiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICAgICAgICAgIDwhLS0gTWluaW1hbGlzdCBNb25vY2hyb21lIENsYXNwcyAvIExhdGNoZXMgLS0+CiAgICAgICAgICAgIDxyZWN0IHg9IjE3MiIgeT0iMjgyIiB3aWR0aD0iMjQiIGhlaWdodD0iMzQiIHJ4PSI1IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgIDxsaW5lIHgxPSIxNzgiIHkxPSIyOTkiIHgyPSIxOTAiIHkyPSIyOTkiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KCiAgICAgICAgICAgIDxyZWN0IHg9IjMxNiIgeT0iMjgyIiB3aWR0aD0iMjQiIGhlaWdodD0iMzQiIHJ4PSI1IiBmaWxsPSIjRkZGRkZGIiBzdHJva2U9IiMwOTA5MEIiIHN0cm9rZS13aWR0aD0iMy41Ii8+CiAgICAgICAgICAgIDxsaW5lIHgxPSIzMjIiIHkxPSIyOTkiIHgyPSIzMzQiIHkyPSIyOTkiIHN0cm9rZT0iIzA5MDkwQiIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICAgICAgICAgIDwvZz4KCiAgICAgICAgPC9nPgogICAgICA8L3N2Zz4=" alt="Show My Work" /></span><h1 style="margin:0">Show My Work — Training Guide &amp; Complete User Manual</h1></div>
+        <p class="hero-lead">
+          Step-by-step live onboarding run-of-show and operational reference for <strong>Show My Work</strong> across Executive / CEO, General Admin, PMO, KAM, Consultant, and Field Technologist roles. Every button, tab, and modal name below matches the live <code>recursive-v2.6</code> interface verbatim.
+        </p>
+
+        <h3>Master Index &amp; Live Training Run-of-Show</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Module</th>
+                <th>Duration</th>
+                <th>Project on Screen</th>
+                <th>Live Staff Deliverable</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><a href="#sec-00"><strong>00</strong></a></td>
+                <td><strong>Instructor Run-of-Show &amp; Classroom Setup</strong></td>
+                <td>10 min</td>
+                <td>Dual: <strong>Executive / CEO</strong> (Web) + <strong>Field Tech</strong> (Phone)</td>
+                <td>Projector paired, <code>CODE: &lt;6-CHAR&gt;</code> displayed, sample site &amp; Masterfile ready</td>
+              </tr>
+              <tr>
+                <td><a href="#sec-01"><strong>01</strong></a></td>
+                <td><strong>Account Onboarding, Company Join Code &amp; Security</strong></td>
+                <td>15 min</td>
+                <td><strong>Field Tech</strong> (<code>Register</code>) → <strong>Executive</strong> (<code>Approvals</code>)</td>
+                <td>Installed, joined via Company Code, approved, Terms accepted, 4 sensors &amp; 2FA active</td>
+              </tr>
+              <tr>
+                <td><a href="#sec-02"><strong>02</strong></a></td>
+                <td><strong>App Navigation &amp; Workspace Customization</strong></td>
+                <td>10 min</td>
+                <td><strong>Executive / CEO</strong> (<code>Overview</code> &amp; <code>Settings</code>)</td>
+                <td>Master Bottom Bar, Global <code>≡</code> Drawer, <code>Notifications</code>, <code>Simple</code>/<code>Advanced</code> &amp; <code>Compact Mode</code></td>
+              </tr>
+              <tr>
+                <td><a href="#sec-03"><strong>03</strong></a></td>
+                <td><strong>Teams, Map Sites &amp; Task Dispatch (<code>Show My Task</code>)</strong></td>
+                <td>15 min</td>
+                <td><strong>PMO / KAM</strong> (<code>Teams</code> → <code>Live Map</code> → <code>Tasks</code>)</td>
+                <td>Create squad, pin geofenced project site, &amp; dispatch task with sub-tasks</td>
+              </tr>
+              <tr>
+                <td><a href="#sec-04"><strong>04</strong></a></td>
+                <td><strong>Field Execution &amp; Zero-Trust Forensic Proof</strong></td>
+                <td>15 min</td>
+                <td><strong>Field Tech</strong> (<code>Capture Proof</code>) → <strong>Executive</strong> (Inspector)</td>
+                <td>Accept alarm, record GPS Check-In, attach watermarked photo, &amp; inspect <code>SHA-256</code> proof</td>
+              </tr>
+              <tr>
+                <td><a href="#sec-05"><strong>05</strong></a></td>
+                <td><strong>Task Chats, Group Threads &amp; Communications</strong></td>
+                <td>10 min</td>
+                <td><strong>PMO</strong> + <strong>Field Tech</strong> (<code>Communications</code>)</td>
+                <td>Send task chat update, quoted reply, &amp; voice note; verify role headers &amp; offline queue</td>
+              </tr>
+              <tr>
+                <td><a href="#sec-06"><strong>06</strong></a></td>
+                <td><strong>Live Map, Health &amp; Telemetry &amp; Emergency SOS</strong></td>
+                <td>10 min</td>
+                <td><strong>Executive / CEO</strong> (<code>Live Map</code>, <code>Telemetry</code>, <code>SOS</code>)</td>
+                <td>Switch <code>Standard</code>/<code>Satellite</code>/<code>Terrain</code>, send live ping, &amp; resolve an SOS drill</td>
+              </tr>
+              <tr>
+                <td><a href="#sec-07"><strong>07</strong></a></td>
+                <td><strong><code>Library</code> (<code>Sheets</code>, <code>Records</code>, <code>Forms</code>, <code>Docs</code>, <code>Vault</code> &amp; <code>Data</code>)</strong></td>
+                <td>20 min</td>
+                <td><strong>Executive / PMO</strong> + <strong>Field Tech</strong> (<code>Assigned to Me</code>)</td>
+                <td>Use 9-dot <code>Library App Switcher</code>, stack <code>+</code> <code>AND</code> filters in <code>Records</code>, &amp; submit a Form</td>
+              </tr>
+              <tr>
+                <td><a href="#sec-08"><strong>08</strong></a></td>
+                <td><strong>Approvals, Requisitions &amp; Corporate Bank Portal Wallet</strong></td>
+                <td>15 min</td>
+                <td><strong>Field Staff</strong> (<code>Request Payout</code>) → <strong>Executive</strong> (<code>Wallet</code>)</td>
+                <td>Set up Bank Portal link, tap deep-linked alert, 1-tap copy bank details, &amp; archive Letterhead PDF</td>
+              </tr>
+              <tr>
+                <td><a href="#sec-09"><strong>09</strong></a></td>
+                <td><strong>Quick Field Troubleshooting &amp; FAQ</strong></td>
+                <td>5 min</td>
+                <td>All Roles (<code>Offline Sync Engine</code> &amp; Permissions)</td>
+                <td>Verify zero pending sync items, fix coarse GPS flags, &amp; know safe Wallet mode switching</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- SECTION 00 -->
+      <section class="manual-section" id="sec-00">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">00</span>
+            <h2>Instructor Run-of-Show</h2>
+          </div>
+          <span class="role-projection-tag">Project: Dual Executive Web + Field Phone</span>
+        </div>
+
+        <h3 id="sec-00-1">00.1 Pre-Session Classroom &amp; Projector Checklist (15 Minutes Before Start)</h3>
+        <ol>
+          <li><strong>Primary Projector Screen (Desktop Browser <code>&gt;= 900px</code>):</strong> Sign in on Chrome or Edge as <strong>Executive / CEO</strong> (or <strong>General Admin</strong> with <code>P3</code> payout delegation) to project company approvals, full Kanban dispatch, Masterfile studios, and Corporate Bank Portal disbursements.</li>
+          <li><strong>Secondary Mobile Mirror (Android Phone or Mobile Viewport):</strong> Keep an Android device signed in as a <strong>Field Technologist (<code>Site Technologist</code>)</strong> or <strong>PMO</strong> so staff can watch mobile bottom-bar navigation, the <strong>Mandatory Dispatch Alarm</strong>, hardware <strong>GPS Check-In</strong>, and the <strong>Zero-Trust Hardened Camera</strong> live.</li>
+          <li><strong>Display the 6-Character Join Code:</strong> Open the Global <span class="ui-btn">≡</span> Navigation Drawer on the Executive screen so the <span class="ui-tab">CODE: &lt;6-CHAR&gt;</span> pill under your company name is visible as trainees walk in.</li>
+          <li><strong>Pre-Stage 3 Training Assets:</strong>
+            <ul>
+              <li>One pinned venue site on <span class="ui-tab">Live Map</span> (e.g., <code>SITE-001</code> — Head Office / Training Hall).</li>
+              <li>One multi-tab <code>.xlsx</code> workbook in <span class="ui-tab">Library</span> → <span class="ui-tab">Show My Sheets</span> for instant <span class="ui-tab">Show My Records</span> and <span class="ui-tab">Show My Forms</span> exercises.</li>
+              <li>Your corporate internet banking login URL (e.g., <code>https://www.firstbanknigeria.com</code>, GTBank GAPS, Access, Zenith, or UBA) ready to paste in Section 08.</li>
+            </ul>
+          </li>
+        </ol>
+
+        <h3 id="sec-00-2">00.2 Live 125-Minute Workshop Pacing &amp; Role Switching</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Block</th>
+                <th>Clock</th>
+                <th>Presenter Action on Projector</th>
+                <th>Trainee Action on Own Phone / Laptop</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Stage 1</strong></td>
+                <td><code>00:00–00:15</code></td>
+                <td>Show <code>/login</code> → <span class="ui-btn">Register</span> → <span class="ui-tab">Join Company</span>, then switch to Executive <span class="ui-tab">Approvals</span> → <span class="ui-tab">Account Approvals</span> and click <span class="ui-btn">Approve Access</span>.</td>
+                <td>Install APK or open <code>/app/</code>, enter 6-character Company Code, tap <span class="ui-btn">Request to Join Company</span>, accept Terms, and tap <span class="ui-btn">Turn On All Permissions</span>.</td>
+              </tr>
+              <tr>
+                <td><strong>Stage 2</strong></td>
+                <td><code>00:15–00:25</code></td>
+                <td>Walk through <span class="ui-tab">Overview</span> KPIs, <span class="ui-btn">≡</span> Drawer, <span class="ui-tab">Notifications</span>, and <span class="ui-tab">Themes &amp; Appearance</span>.</td>
+                <td>Toggle <span class="ui-tab">Simple</span> vs. <span class="ui-tab">Advanced</span>, switch <span class="ui-btn">Compact Mode</span> ON, and activate <strong>Google Authenticator 2FA</strong>.</td>
+              </tr>
+              <tr>
+                <td><strong>Stage 3</strong></td>
+                <td><code>00:25–00:40</code></td>
+                <td>Create a squad in <span class="ui-tab">Teams</span>, pin a site on <span class="ui-tab">Live Map</span>, and create a task via <span class="ui-btn">+ New Task</span>.</td>
+                <td>PMOs/KAMs assemble their team, attach a pinned site, add 2 subtasks, and dispatch to <span class="ui-tab">Assembled Team</span>.</td>
+              </tr>
+              <tr>
+                <td><strong>Stage 4</strong></td>
+                <td><code>00:40–00:55</code></td>
+                <td>Mirror phone alarm → <span class="ui-btn">ACCEPT TASK &amp; START LIVE TRACKING</span> → <span class="ui-btn">Capture Proof</span>; inspect on Executive laptop.</td>
+                <td>Field staff tap <span class="ui-btn">Arrived / Check In</span>, <span class="ui-btn">Start task</span>, capture 1 watermarked photo, and tap <span class="ui-btn">Attach to Task</span>.</td>
+              </tr>
+              <tr>
+                <td><strong>Stage 5</strong></td>
+                <td><code>00:55–01:05</code></td>
+                <td>Demonstrate <span class="ui-btn">Task Chat</span> vs. <span class="ui-tab">Communications</span> tabs and quoted replies.</td>
+                <td>Send a quoted reply and a push-to-talk voice note inside the assigned task's chat thread.</td>
+              </tr>
+              <tr>
+                <td><strong>Stage 6</strong></td>
+                <td><code>01:05–01:15</code></td>
+                <td>Switch <span class="ui-tab">Standard</span> / <span class="ui-tab">Satellite</span> / <span class="ui-tab">Terrain</span> on <span class="ui-tab">Live Map</span> and click <span class="ui-btn">Simulate / Drill SOS Alert</span>.</td>
+                <td>Tap <span class="ui-btn">Send Telemetry Ping</span> in <span class="ui-tab">Health &amp; Telemetry</span>; watch live SOS resolution and audit trail.</td>
+              </tr>
+              <tr>
+                <td><strong>Stage 7</strong></td>
+                <td><code>01:15–01:35</code></td>
+                <td>Use 9-dot <span class="ui-btn">Library App Switcher</span>; publish a <span class="ui-tab">Show My Records</span> Blind Lookup view &amp; a Sheet-linked Form.</td>
+                <td>Open <span class="ui-tab">Assigned to Me</span>, stack two terms using <span class="ui-btn">+</span> (<span class="badge-and">AND</span>), tap <span class="ui-btn">Lookup</span>, and submit 1 Form response.</td>
+              </tr>
+              <tr>
+                <td><strong>Stage 8–9</strong></td>
+                <td><code>01:35–02:00</code></td>
+                <td>Configure <span class="ui-tab">Corporate Bank Portal</span> in <span class="ui-btn">⚙</span>, tap deep-linked payout alert, copy chips, &amp; click <span class="ui-btn">Mark Paid &amp; Issue Receipt</span>.</td>
+                <td>Submit a practice <span class="ui-btn">Request Payout</span>, view issued <strong>Company Letterhead Receipt PDF</strong> in <span class="ui-tab">Document Vault</span>, and check <span class="ui-tab">Offline Sync Engine</span>.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 01 -->
+      <section class="manual-section" id="sec-01">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">01</span>
+            <h2>Account Onboarding, Company Join Code &amp; Security</h2>
+          </div>
+          <span class="role-projection-tag">Project: Field Registration → Executive Approvals</span>
+        </div>
+
+        <h3 id="sec-01-1">01.1 Web Workspace vs. Android APK Installation</h3>
+        <ul>
+          <li><strong>Web Browser (<code>https://showmywork.xyz/app/</code>):</strong> Recommended for Executives, General Admin, PMOs, KAMs, Consultants, and desk operations. Open in Chrome, Edge, or Safari; the instant <em>Show My Work — Initializing Workspace...</em> skeleton hands off directly to <code>/login</code>. Click <strong>Allow</strong> when your browser requests Location and Notifications.</li>
+          <li><strong>Android Native App (<code>https://showmywork.xyz/download</code>):</strong> Required for Field Technologists, Site Supervisors, Pickup Personnel, and mobile Executives. Download the <strong>Android <code>arm64</code></strong> (modern phones) or <strong>Universal <code>.apk</code></strong>, tap to install, and open <strong>Show My Work</strong>. Check for over-the-air updates anytime via <span class="ui-tab">Settings &amp; Preferences</span> → <span class="ui-tab">About</span>.</li>
+        </ul>
+
+        <div class="callout">
+          <div class="callout-title">Android Background Keep-Alive Behavior</div>
+          Pressing the Android system <strong>Back</strong> gesture from the main workspace minimizes Show My Work cleanly to the background without killing the engine — keeping your 30-second GPS heartbeat, dispatch alarms, and incoming VoIP call ringers alive while you use other apps.
+        </div>
+
+        <h3 id="sec-01-2">01.2 Registering with the 6-Character Company Code</h3>
+        <p><strong>Where Executives / Admins Find the Code:</strong> Open the top-left <span class="ui-btn">≡</span> Drawer and tap the <span class="ui-tab">CODE: &lt;6-CHAR&gt;</span> badge to copy it to your clipboard, or view it under <span class="ui-tab">Settings &amp; Preferences</span> → <span class="ui-tab">Company Profile &amp; Branding</span>.</p>
+        <ol>
+          <li>On the <strong>Show My Work</strong> login screen, tap <span class="ui-btn">Register</span> beside <em>"Don't have an account?"</em>.</li>
+          <li>On <span class="ui-tab">Create Account</span>, keep the top segmented switch on <span class="ui-btn">Join Company</span> <em>(never tap <code>Create Company</code> unless founding a separate tenant)</em>.</li>
+          <li>Enter your <strong><code>6-Character Company Code</code></strong> (e.g., <code>A9D85B</code>).</li>
+          <li>Select your <strong><code>Requested Role / Position</code></strong>:
+            <ul>
+              <li><code>Field Technologist</code></li>
+              <li><code>Project Management Officer (PMO)</code></li>
+              <li><code>Key Account Manager</code></li>
+              <li><code>Consultant</code></li>
+              <li><code>General Admin</code></li>
+            </ul>
+          </li>
+          <li><strong>If you chose <code>Field Technologist</code></strong>, select your <strong><code>Field Technologist Sub-Role</code></strong>:
+            <ul>
+              <li><code>Site Technologist</code></li>
+              <li><code>Material Pick-Up Personnel</code></li>
+              <li><code>Material Supplier</code></li>
+              <li><code>Freelance Technologist (L1 / L2)</code> → then pick <code>Level 1 (Standard Field Execution)</code> or <code>Level 2 (Senior Specialist &amp; Rigging)</code>.</li>
+            </ul>
+          </li>
+          <li>Enter your official <strong><code>Full Name</code></strong>, <strong><code>Work Email</code></strong>, and <strong><code>Password</code></strong> (minimum 6 characters), then tap <span class="ui-btn">Request to Join Company</span>.</li>
+        </ol>
+
+        <h3 id="sec-01-3">01.3 Executive Approval Gate, Terms Shield &amp; Mobile 4-Sensor Gate</h3>
+        <div class="flow-strip">
+          <div class="flow-step">
+            <div class="flow-step-num">GATE 1</div>
+            <div class="flow-step-title">Approval Pending</div>
+            <p class="flow-step-desc">Executive or General Admin opens <span class="ui-tab">Approvals</span> → <span class="ui-tab">Account Approvals</span>, reviews role &amp; 9 permissions, and taps <span class="ui-btn">Approve Access</span>. Staff tap <span class="ui-btn">Check Approval Status</span>.</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">GATE 2</div>
+            <div class="flow-step-title">Terms &amp; Privacy Shield</div>
+            <p class="flow-step-desc">Staff review the Enterprise Service Agreement &amp; Privacy Shield, tick the agreement checkbox, and tap <span class="ui-btn">Accept &amp; Enter Workspace</span>.</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">GATE 3 (ANDROID)</div>
+            <div class="flow-step-title">Required Workspace Permissions</div>
+            <p class="flow-step-desc">Tap <span class="ui-btn">Turn On All Permissions</span> to grant GPS, Camera, Microphone, &amp; Notifications + enable <span class="ui-tab">Unrestricted Background Activity</span>.</p>
+          </div>
+        </div>
+
+        <p><strong>Custom Operational Abilities inside <span class="ui-tab">Account Approvals</span>:</strong> Expanding <span class="ui-tab">Show My Permissions (Custom Operational Abilities)</span> on any non-executive card reveals all 9 delegable capabilities (capabilities already built into the selected role display an <span class="ui-tab">Included in Role</span> badge):</p>
+        <ul>
+          <li><code>Can Create &amp; Dispatch Tasks</code> • <code>Can Approve Material &amp; Payment Requisitions</code> • <code>Can Execute Wallet Payouts for Approved Requests</code> <em>(P3 Treasury/Bank Portal payer delegation)</em></li>
+          <li><code>Can Pin, Edit &amp; Manage Map Sites</code> • <code>Can View Compliance Audit Logs</code> • <code>Can Export Compliance &amp; Financial P&amp;L Reports</code></li>
+          <li><code>Can Design Custom Reports &amp; Pivot Dashboards</code> • <code>Can Manage Material Catalog &amp; Procurement</code> • <code>Can Create &amp; Edit Workspace Documents</code></li>
+          <li><em>Duplicate or unauthorized signups?</em> Click <span class="ui-btn">Reject &amp; Delete</span> to remove the account cleanly.</li>
+        </ul>
+
+        <h3 id="sec-01-4">01.4 Setting Up 2FA (Google Authenticator), Biometrics &amp; Wallet PIN</h3>
+        <ol>
+          <li><strong>Google Authenticator 2FA:</strong> Open <span class="ui-tab">Settings &amp; Preferences</span> → <span class="ui-tab">Login &amp; Security (2FA &amp; Biometrics)</span> → <span class="ui-tab">Two-Step Verification (Google Authenticator)</span> → tap <span class="ui-btn">Enable Google Authenticator</span>. Scan the QR code (or tap <span class="ui-btn">Copy Setup Key</span> / <span class="ui-btn">Open Authenticator App</span>), enter the 6-digit code, tap <span class="ui-btn">Verify &amp; Activate 2FA</span>, and store your backup codes safely.</li>
+          <li><strong>Biometric &amp; Per-Module Locks:</strong> Toggle <span class="ui-tab">Biometric Unlock on App Launch</span>, <span class="ui-tab">Verify Sensitive Actions</span>, and optional <span class="ui-tab">Per-module biometric lock</span> checkboxes (e.g., locking <code>Wallet</code> or <code>Settings</code>). Keep <span class="ui-tab">Remember Session</span> <strong>ON</strong> for uninterrupted field work.</li>
+          <li><strong>4-Digit Payment PIN:</strong> Open <span class="ui-tab">Settings &amp; Preferences</span> → <span class="ui-tab">Banking &amp; Wallet Security</span> to set your 4-digit Payment PIN and inactivity auto-lock timer.</li>
+        </ol>
+
+        <h3 id="sec-01-5">01.5 Role Interaction Matrix</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Role</th>
+                <th>Default Route</th>
+                <th>How They Interact With the Rest of the Team</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Executive / CEO</strong></td>
+                <td><code>/exec</code></td>
+                <td>Governs branding, enabled modules, &amp; database locks; approves accounts &amp; payouts; configures <code>Corporate Bank Portal</code> &amp; issues <strong>Company Letterhead Receipt PDFs</strong>; oversees <code>Emergency SOS</code> &amp; <code>Audit Log</code>.</td>
+              </tr>
+              <tr>
+                <td><strong>General Admin</strong></td>
+                <td><code>/exec</code></td>
+                <td>Reviews <code>Account Approvals</code>, manages <code>Teams</code> &amp; <code>Personnel</code>, dispatches tasks, manages <code>Inventory</code> &amp; sites, exports reports, and audits compliance trails.</td>
+              </tr>
+              <tr>
+                <td><strong>PMO / Team Leader</strong></td>
+                <td><code>/lead</code></td>
+                <td>Leads assembled teams, pins sites on <code>Live Map</code>, dispatches &amp; reviews tasks, inspects field forensic proof, and builds <code>Show My Records</code> &amp; <code>Show My Forms</code> workflows.</td>
+              </tr>
+              <tr>
+                <td><strong>KAM / Dispatcher</strong></td>
+                <td><code>/exec</code></td>
+                <td>Maintains client site codes (<code>Alternate / Client ID</code>), dispatches individual/squad work orders, manages <code>Board Settings</code>, and tracks SLA delivery &amp; requisitions.</td>
+              </tr>
+              <tr>
+                <td><strong>Field Technologist</strong><br><em>(Site, Pick-Up, Supplier, Freelance L1/L2)</em></td>
+                <td><code>/tech</code></td>
+                <td>Accepts dispatch alarms, logs hardware <code>Arrived / Check In</code>, shoots tamper-evident camera/video proof, runs <code>Assigned to Me</code> Records lookups &amp; Forms, confirms pickups, and submits payout requests.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="exercise-card">
+          <div class="exercise-header">
+            <span>Live Hands-On Exercise 01 — Staff Registration &amp; Approval</span>
+            <span class="meta-pill">5 Minutes</span>
+          </div>
+          Have every staff member register under <span class="ui-btn">Join Company</span> with today's 6-character Company Code. Project <span class="ui-tab">Approvals</span> → <span class="ui-tab">Account Approvals</span>, expand <span class="ui-tab">Show My Permissions</span> on one PMO and one Field Technologist card, click <span class="ui-btn">Approve Access</span>, and verify everyone passes <span class="ui-tab">Terms &amp; Privacy Shield</span> and <span class="ui-btn">Turn On All Permissions</span>.
+        </div>
+      </section>
+
+      <!-- SECTION 02 -->
+      <section class="manual-section" id="sec-02">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">02</span>
+            <h2>App Navigation &amp; Workspace Customization</h2>
+          </div>
+          <span class="role-projection-tag">Project: Executive Overview &amp; Settings</span>
+        </div>
+
+        <h3 id="sec-02-1">02.1 <code>Overview</code> Dashboard (<code>Operations Overview</code>)</h3>
+        <ul>
+          <li><strong>Interactive KPI Cards:</strong> Tap <span class="ui-tab">Online Technicians</span> (opens <code>Health &amp; Telemetry</code>), <span class="ui-tab">Total Tasks</span> (opens breakdown with <span class="ui-btn">Open Show My Task</span>), <span class="ui-tab">Active Alerts</span> (<span class="ui-btn">Open Emergency SOS</span>), <span class="ui-tab">Pending Approvals</span> (<span class="ui-btn">Open Approvals</span>), <span class="ui-tab">Completed (Done)</span>, or <span class="ui-tab">Inventory Alerts</span>.</li>
+          <li><strong>Command Center Shortcuts:</strong> Direct launch tiles for every active module, including dedicated shortcuts to <span class="ui-tab">Show My Forms</span> and <span class="ui-tab">Show My Records</span>.</li>
+        </ul>
+
+        <h3 id="sec-02-2">02.2 Mobile Bottom Bar vs. Global <code>≡</code> Navigation Drawer</h3>
+        <ul>
+          <li><strong>Mobile Bottom Bar (5 Priority Slots):</strong> Shows crisp single-line labels — <span class="ui-tab">Overview</span>, <span class="ui-tab">Tasks</span>, <span class="ui-tab">Approvals</span> / <span class="ui-tab">Map</span>, <span class="ui-tab">SOS</span>, <span class="ui-tab">Chat</span>, and <span class="ui-tab">Wallet</span>. Selecting <span class="ui-tab">Library</span>, <span class="ui-tab">Inventory</span>, or <span class="ui-tab">Health</span> from the drawer swaps it cleanly into the active bottom slot.</li>
+          <li><strong>Global <span class="ui-btn">≡</span> Drawer (<code>Navigation Menu</code>):</strong> Available at the top-left of every root module (including inside <span class="ui-tab">Library</span>). Displays Company Name, 1-tap copyable <span class="ui-tab">CODE: &lt;CODE&gt;</span>, your avatar/role card (tap to open <span class="ui-tab">Settings &amp; Preferences</span>), all enabled modules, and <span class="ui-btn">Sign Out</span>. Sub-screens always show a single <span class="ui-btn">←</span> Back arrow.</li>
+        </ul>
+
+        <h3 id="sec-02-3">02.3 <code>Notifications</code> Bell &amp; Actionable Deep-Links</h3>
+        <p>Tap the top-right bell icon to open <span class="ui-tab">Notifications</span> / <span class="ui-tab">Notifications Center</span>:</p>
+        <ul>
+          <li>Displays unread count pill and <span class="ui-btn">Mark All as Read</span> (desktop) / <span class="ui-btn">Mark all read</span> (mobile).</li>
+          <li><strong>1-Tap Deep-Linking:</strong> Tapping an alert takes you directly to the target task, assigned Record view, or pending Wallet payout request (<code>/wallet?tab=approvals&amp;intentId=&lt;id&gt;</code>). Failed background sync items also provide a 1-tap <span class="ui-btn">Retry Sync</span> action here.</li>
+        </ul>
+
+        <h3 id="sec-02-4">02.4 Themes, Pure Black &amp; <code>Simple</code> vs. <code>Advanced</code> + <code>Compact Mode</code></h3>
+        <p>Open <span class="ui-tab">Settings &amp; Preferences</span> → <span class="ui-tab">Themes &amp; Appearance</span>:</p>
+        <ol>
+          <li><strong>Workspace complexity (<span class="ui-btn">Simple</span> vs. <span class="ui-btn">Advanced</span>):</strong> Choose <span class="ui-btn">Simple</span> for guided helper cards during onboarding, or <span class="ui-btn">Advanced</span> for full power-user controls.</li>
+          <li><strong><span class="ui-btn">Compact Mode</span> Switch:</strong> Independent toggle that hides verbose banners and secondary helper text across both <code>Simple</code> and <code>Advanced</code> modes for maximum vertical space on <code>360dp</code> phone screens.</li>
+          <li><strong>Mode, Pure Black &amp; Color Themes:</strong> Switch <code>Light</code> / <code>Dark</code> / <code>System</code>, enable <strong>Pure Black (AMOLED)</strong> to save battery in the field, and pick your preferred palette.</li>
+        </ol>
+      </section>
+
+      <!-- SECTION 03 -->
+      <section class="manual-section" id="sec-03">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">03</span>
+            <h2>Teams, Map Sites &amp; Task Dispatch (<code>Show My Task</code>)</h2>
+          </div>
+          <span class="role-projection-tag">Project: PMO / KAM / Executive</span>
+        </div>
+
+        <h3 id="sec-03-1">03.1 Creating Teams &amp; Managing Personnel (<code>Teams</code> → <code>Team Directory</code>)</h3>
+        <ol>
+          <li>Open <span class="ui-tab">Teams</span> from the drawer/sidebar to view <span class="ui-tab">Personnel</span> (deduplicated company roster) and <span class="ui-tab">Teams</span>.</li>
+          <li>Click <span class="ui-btn">Create Team</span> in the top-right AppBar to open <span class="ui-tab">Create New Team</span>:
+            <ul>
+              <li>Enter <strong><code>Team Name</code></strong> (e.g., <code>Victoria Island Maintenance Squad</code>).</li>
+              <li>Select <strong><code>PMO / Team Leader</code></strong>.</li>
+              <li>Tap <strong><code>Team Members</code></strong> (<em>Search &amp; select team members...</em>), tick multiple colleagues in the searchable modal, and confirm — selected staff appear as clean removable <code>×</code> chips.</li>
+            </ul>
+          </li>
+          <li>Click <span class="ui-btn">Create Team</span>. Team chat rooms and task visibility scopes sync automatically.</li>
+        </ol>
+
+        <h3 id="sec-03-2">03.2 Pinning Operational Project Sites (<code>Live Map</code>)</h3>
+        <ol>
+          <li>Open <span class="ui-tab">Live Map</span> and search an address or code in <strong><code>Search Site ID or Location (e.g. Ibadan, Yaba, Ikeja)...</code></strong>, or inspect existing pins via <span class="ui-btn">Site Directory (N)</span> / <span class="ui-btn">Sites (N)</span>.</li>
+          <li>Tap the map target to open <span class="ui-tab">Pin Operational Site</span>:
+            <ul>
+              <li><strong><code>Site Name *</code></strong> (e.g., <code>Lekki Phase 1 Substation</code>)</li>
+              <li><strong><code>Site ID / Code (auto)</code></strong> (e.g., <code>SITE-003</code>) &amp; <strong><code>Anchor ID (auto)</code></strong> (<code>ANC-SITE-003</code>)</li>
+              <li><strong><code>Alternate / Client ID (optional)</code></strong> (e.g., <code>MTN-VI-001</code>)</li>
+              <li><strong>Geofence Radius</strong> (default <code>150</code>m), <strong>Security Zone</strong>, and <strong>Visibility Scope</strong> (<code>EVERYONE</code> or selected roles/users).</li>
+            </ul>
+          </li>
+          <li>Save the site pin (or batch-import hundreds of sites from <code>.xlsx</code> / <code>.csv</code> with 1-tap Undo/Redo).</li>
+        </ol>
+
+        <h3 id="sec-03-3">03.3 Creating &amp; Dispatching Tasks (<code>Show My Task</code>)</h3>
+        <ol>
+          <li>Open <span class="ui-tab">Tasks</span> (<code>Show My Task — Dispatch Board</code>). Desktop displays 4 drag-and-drop columns (<span class="ui-tab">To Do</span>, <span class="ui-tab">In Progress</span>, <span class="ui-tab">Under Review</span>, <span class="ui-tab">Completed</span>) plus calendar filter, <span class="ui-btn">Export Task Dispatch PDF</span>, and <span class="ui-btn">Board Settings</span> (<code>⚙</code>).</li>
+          <li>Click <span class="ui-btn">+ New Task</span> to open <span class="ui-tab">Create New Task</span>:
+            <ul>
+              <li>Enter <strong><code>Task Title</code></strong> and <strong><code>Description / Instructions</code></strong>.</li>
+              <li>Select <strong><code>Priority Level</code></strong>: <code>LOW</code>, <code>MEDIUM</code>, <code>HIGH</code>, or <code>CRITICAL</code>.</li>
+              <li><strong>Assign Individual vs. Team:</strong> Switch the segmented selector between <span class="ui-btn">Individual</span> (search worker by name, role, or email) and <span class="ui-btn">Assembled Team</span> (search team by name).</li>
+              <li>Toggle <strong><code>Attach Site / Location</code></strong> ON and choose the pinned project site.</li>
+              <li>Toggle <strong><code>Add Subtasks</code></strong> ON to add step-by-step items to the <strong><code>Sub-Task Execution Checklist</code></strong>.</li>
+            </ul>
+          </li>
+          <li>Submit the task to dispatch immediately with real-time push alerts.</li>
+        </ol>
+
+        <div class="exercise-card">
+          <div class="exercise-header">
+            <span>Live Hands-On Exercise 03 — Team &amp; Task Dispatch</span>
+            <span class="meta-pill">5 Minutes</span>
+          </div>
+          Each PMO/KAM creates a squad via <span class="ui-btn">Create Team</span>, confirms a pinned site on <span class="ui-tab">Live Map</span>, and dispatches one <code>HIGH</code> priority task via <span class="ui-btn">+ New Task</span> to <span class="ui-btn">Assembled Team</span> with <strong><code>Attach Site / Location</code></strong> ON and 2 checklist items.
+        </div>
+      </section>
+
+      <!-- SECTION 04 -->
+      <section class="manual-section" id="sec-04">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">04</span>
+            <h2>Field Execution &amp; Zero-Trust Forensic Proof</h2>
+          </div>
+          <span class="role-projection-tag">Project: Field Technologist Phone → Supervisor Audit</span>
+        </div>
+
+        <h3 id="sec-04-1">04.1 Accepting Tasks &amp; Moving to <code>In Progress</code></h3>
+        <ol>
+          <li><strong>Mandatory Dispatch Alarm:</strong> Any <code>MEDIUM</code>, <code>HIGH</code>, or <code>CRITICAL</code> assignment triggers the full-screen <span class="badge-sos">MANDATORY DISPATCH ALARM</span>. Tap <span class="ui-btn">ACCEPT TASK &amp; START LIVE TRACKING</span> to unlock navigation and begin live telemetry.</li>
+          <li>Open the task (<span class="ui-tab">Task Details</span>) to view the SLA countdown timer, tap the teal Site badge if you need map directions, and tap <span class="ui-btn">Start task</span> to move the task from <span class="ui-tab">To Do</span> to <span class="ui-tab">In Progress</span>.</li>
+          <li>Tick off items inside <strong><code>Sub-Task Execution Checklist</code></strong> (<code>X/Y Complete</code>) as each step is completed on site.</li>
+        </ol>
+
+        <h3 id="sec-04-2">04.2 Hardware GPS Check-In &amp; Material Logging</h3>
+        <ul>
+          <li>Upon arriving at the site, tap <span class="ui-btn">Arrived / Check In</span>. A verified <span class="badge-ok">GPS check-in recorded</span> card appears with your local timestamp and exact coordinates.</li>
+          <li>Need materials? Tap <span class="ui-btn">Log Materials Used</span> to deduct field stock or <span class="ui-btn">Request Catalog Material / Manpower / Machine</span> to raise a requisition pre-filled with the task's Site ID.</li>
+        </ul>
+
+        <h3 id="sec-04-3">04.3 Capturing Tamper-Evident Camera &amp; Video Proof</h3>
+        <ol>
+          <li>Inside <span class="ui-tab">Task Details</span>, tap <span class="ui-btn">Capture Proof</span> to launch the direct-sensor <strong>Zero-Trust Hardened Camera</strong> (<code>Proof: &lt;Task Title&gt;</code> — gallery uploads are blocked).</li>
+          <li>Verify the live <strong>3-Zone Forensic HUD</strong>:
+            <ul>
+              <li><strong>Top-Left:</strong> Live circular compass ring (<code>N</code> + degrees).</li>
+              <li><strong>Bottom-Left:</strong> Active Site ID / Task tile.</li>
+              <li><strong>Bottom-Right 6-Line Stamp:</strong> Field timestamp, cardinal Lat/Lng, compass heading, altitude, speed, and <code>Index number: 1 (Full Name (Role))</code>.</li>
+            </ul>
+          </li>
+          <li>Select <span class="ui-btn">Photo</span> or <span class="ui-btn">Video</span> (stamps <code>REC 00:XX • FORENSIC GPS</code>) and press the shutter.</li>
+          <li>On the preview screen, confirm <em>Sealing forensic watermark...</em> completes, check the GPS verification badge &amp; <code>SHA-256</code> hash, add <strong><code>Operational Notes / Tag</code></strong>, and tap <span class="ui-btn">Attach to Task</span>.</li>
+          <li>When all work and proof uploads are done, tap <span class="ui-btn">Mark complete</span>.</li>
+        </ol>
+
+        <h3 id="sec-04-4">04.4 Reading the <code>Forensic Proof &amp; Watermark Inspector</code></h3>
+        <p>Tap any card under <strong><code>Field Verification Media</code></strong> (<em>"Tap to inspect forensic watermark"</em>) to open <span class="ui-tab">Forensic Proof &amp; Watermark Inspector</span>:</p>
+        <ul>
+          <li><strong>Authenticity Badge:</strong> <span class="badge-ok">VERIFIED AUTHENTIC</span> (hardware GPS lock) vs. <span class="badge-warn">COARSE / UNVERIFIED LOCATION</span> (honest disclosure when GPS accuracy is <code>&gt; 500m</code> or unavailable indoors).</li>
+          <li><strong>Zoomable Proof Viewer (<code>0.8x–4.0x</code>):</strong> Pinch/scroll to inspect equipment serials alongside the Task + Site banner.</li>
+          <li><strong><code>Compass Heading &amp; Direction</code>:</strong> Exact magnetic bearing (or honest <code>N/A</code> if hardware lacks a magnetometer).</li>
+          <li><strong><code>GPS Coordinates &amp; Accuracy</code>:</strong> Exact <code>lat, lng (±Xm)</code> + 1-tap <span class="ui-btn">View Location on Show My Map</span> button.</li>
+          <li><strong><code>Verified Actor</code>:</strong> <code>Uploader Name • Role • Company Code: &lt;CODE&gt;</code>.</li>
+          <li><strong><code>Timestamps (Local &amp; UTC)</code></strong> &amp; <strong><code>Cryptographic Integrity (SHA-256)</code>:</strong> Full 64-character selectable SHA-256 file hash + <span class="ui-btn">Download</span> button.</li>
+        </ul>
+
+        <h3 id="sec-04-5">04.5 Authorized Media Cleanup (<code>Delete Proof</code>)</h3>
+        <p>Strictly the <strong>uploader</strong>, <strong>task creator</strong>, assigned <strong>Team Leader</strong>, <strong>General Admin</strong>, or <strong>Executive / CEO</strong> can delete accidental/blurry uploads via the card's red trash icon or <span class="ui-btn">Delete Proof</span> inside the inspector → confirm <span class="ui-btn">Delete Attachment</span>. Purges storage cleanly and logs an audit entry.</p>
+      </section>
+
+      <!-- SECTION 05 -->
+      <section class="manual-section" id="sec-05">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">05</span>
+            <h2>Task Chats, Group Threads &amp; Communications</h2>
+          </div>
+          <span class="role-projection-tag">Project: PMO + Field Technologist</span>
+        </div>
+
+        <h3 id="sec-05-1">05.1 Task-Linked Chats vs. <code>Communications</code> DMs &amp; Groups</h3>
+        <ul>
+          <li><strong>Task-Linked Chat:</strong> Tap <span class="ui-btn">Task Chat</span> inside any <span class="ui-tab">Task Details</span> screen (or open <span class="ui-tab">Communications</span> → <span class="ui-tab">Tasks</span> tab) to keep all site troubleshooting tied to that work order.</li>
+          <li><strong><code>Communications</code> 4-Tab Hub:</strong>
+            <ul>
+              <li><span class="ui-tab">Chats</span> — 1-on-1 DMs and Team/Department groups. Tap the bottom-right chat FAB (<span class="ui-btn">New Chat or Group</span>) or <code>⋮</code> → <span class="ui-tab">New group</span>, <span class="ui-tab">Starred / Favorite chats</span>, <span class="ui-tab">Read all</span>, or <span class="ui-tab">Chat Settings</span>.</li>
+              <li><span class="ui-tab">Announcements</span> — Executive/Admin company-wide notices via the <span class="ui-btn">Broadcast</span> FAB.</li>
+              <li><span class="ui-tab">Tasks</span> — All task-linked threads in one list.</li>
+              <li><span class="ui-tab">Calls</span> — VoIP audio/video call logs + <span class="ui-btn">Start a Call</span> FAB.</li>
+            </ul>
+          </li>
+        </ul>
+
+        <h3 id="sec-05-2">05.2 Sender + Role Headers, Quoted Replies &amp; Voice/Video Notes</h3>
+        <ul>
+          <li><strong>Sender + Role Header:</strong> Incoming messages display <strong><code>Sender Name • Role</code></strong> at the top of the bubble <em>above</em> any quoted reply block so authority and department context are unmistakable.</li>
+          <li><strong>Quoted Replies:</strong> Swipe right on any message bubble (or long-press / right-click → <strong>Reply</strong>) to attach a quoted header.</li>
+          <li><strong>Rich Media &amp; Push-to-Talk:</strong> Capture annotated photos via <code>MediaCaptureAndEditorStudio</code> or forensic <code>Tracking Camera</code>, record <strong>Voice Notes</strong> / <strong>Video Notes</strong> (with instant <code>.mp4</code> Stage-2 preview before sending), or save official shared files into Vault via <span class="ui-btn">Save to Document Vault</span>.</li>
+        </ul>
+
+        <h3 id="sec-05-3">05.3 Offline Queuing on Weak Field Networks</h3>
+        <p>Messages, reactions, and media sent in low-signal zones save immediately to the local SQLite outbox with monotonic timestamps so threads never freeze or scramble, flushing automatically in the background when connectivity returns.</p>
+      </section>
+
+      <!-- SECTION 06 -->
+      <section class="manual-section" id="sec-06">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">06</span>
+            <h2>Live Map, Health &amp; Telemetry &amp; Emergency SOS</h2>
+          </div>
+          <span class="role-projection-tag">Project: Executive Command Center</span>
+        </div>
+
+        <h3 id="sec-06-1">06.1 Switching <code>Standard</code> / <code>Satellite</code> / <code>Terrain</code> Map Views</h3>
+        <ol>
+          <li>On <span class="ui-tab">Live Map</span>, open <span class="ui-btn">Layers &amp; Controls</span> (<code>Map Page Settings &amp; Layers</code>).</li>
+          <li>Under <strong><code>Map Base Layer (Standard / Satellite / Terrain)</code></strong>, switch between <span class="ui-btn">Standard</span> (Street), <span class="ui-btn">Satellite</span> (aerial compound view), <span class="ui-btn">Terrain</span> (elevation), and <span class="ui-btn">Dark</span>, plus the 1-tap HUD <strong>Traffic</strong> pill.</li>
+          <li>Toggle <span class="ui-tab">Company Sites (from Site Directory)</span>, <span class="ui-tab">Active Task Locations</span>, <span class="ui-tab">Live Staff GPS</span> (1 deduplicated pin per employee; fresh online within <code>&lt;= 5 min</code>), and <span class="ui-tab">Security Zone Color Coding</span>.</li>
+        </ol>
+
+        <h3 id="sec-06-2">06.2 Monitoring Field Check-Ins &amp; Device Telemetry (<code>Health &amp; Telemetry</code>)</h3>
+        <ul>
+          <li>Open <span class="ui-tab">Health &amp; Telemetry</span> to monitor GPS accuracy (<code>±m</code>), battery %, online/offline status, and check-in counts across your roster.</li>
+          <li>Tap the crosshair icon (<span class="ui-btn">Send Telemetry Ping</span>) in the AppBar to log an immediate check-in, tap <span class="ui-btn">Live Map</span> to fly to active field staff, or tap any colleague card to inspect chronological <strong>Worker Telemetry History</strong>.</li>
+        </ul>
+
+        <h3 id="sec-06-3">06.3 Triggering &amp; Resolving <code>Emergency SOS</code> Alerts</h3>
+        <ul>
+          <li><strong>Triggering SOS (Field Staff):</strong> Open <span class="ui-tab">Emergency SOS</span> and tap <span class="ui-btn">TRIGGER EMERGENCY SOS</span> on the red card (or press-and-hold the shell Quick SOS pill for 2 seconds). Broadcasts <strong>5-second live GPS coordinates</strong> and opens a covert audio feed to Command Center responders.</li>
+          <li><strong>Simulating a Classroom Drill (Executive):</strong> Click <span class="ui-btn">Simulate / Drill SOS Alert</span> in the top-right AppBar of <span class="ui-tab">Emergency SOS</span>.</li>
+          <li><strong>Resolving SOS (Command Center):</strong> Click Resolve on the active alert card → in <span class="ui-tab">Resolve Emergency SOS</span>, choose a mandatory <strong><code>Resolution Category</code></strong> (<code>Technician Safe &amp; Contacted</code>, <code>False Alarm (Accidental Hold)</code>, <code>Dispatch Dispatched &amp; Cleared</code>, or <code>Emergency Services Escalated</code>) → click <span class="ui-btn">CONFIRM RESOLUTION</span>. Terminates covert audio, restores standard 30s GPS heartbeat, and logs <code>SOS_RESOLVED</code> in <span class="ui-tab">Audit Log</span>.</li>
+        </ul>
+      </section>
+
+      <!-- SECTION 07 -->
+      <section class="manual-section" id="sec-07">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">07</span>
+            <h2><code>Library</code> (<code>Sheets</code>, <code>Records</code>, <code>Forms</code>, <code>Docs</code>, <code>Vault</code> &amp; <code>Data</code>)</h2>
+          </div>
+          <span class="role-projection-tag">Project: Studio (Exec/PMO) + Assigned to Me (Staff)</span>
+        </div>
+
+        <h3 id="sec-07-1">07.1 Using the Top Domain Bar &amp; Right-Side <code>Library App Switcher</code></h3>
+        <p>Open <span class="ui-tab">Library</span> on the bottom bar (or <span class="ui-tab">Knowledge Base</span> in the drawer/sidebar):</p>
+        <ul>
+          <li><strong>Left <span class="ui-btn">≡</span> Icon:</strong> Opens the global workspace navigation drawer from anywhere in Library.</li>
+          <li><strong>Center 3-Domain Bar:</strong> Switch between <span class="ui-tab">Offices</span> (<code>Sheets | Records | Forms | Docs | Presentations | Draw</code>), <span class="ui-tab">Document Vault</span> (<span class="ui-tab">Vault</span> on compact phones), and <span class="ui-tab">Data</span>.</li>
+          <li><strong>Right-Side 9-Dot <span class="ui-btn">Library App Switcher</span>:</strong> Located next to the top-right <span class="ui-btn">✕</span> button. Tap it anytime to jump in 1 click directly to <strong><code>Show My Sheets</code></strong>, <strong><code>Show My Records</code></strong>, <strong><code>Show My Forms</code></strong>, <strong><code>Show My Docs</code></strong>, <strong><code>Presentations</code></strong>, <strong><code>Draw</code></strong>, <strong><code>Document Vault</code></strong>, or <strong><code>Data</code></strong>.</li>
+        </ul>
+
+        <h3 id="sec-07-2">07.2 Managing Masterfiles in <code>Show My Sheets</code></h3>
+        <ul>
+          <li>Upload 29+ tab <code>.xlsx</code> Masterfiles, <code>.csv</code> files, or Google Sheets URLs with full 60 FPS scrolling, <code>Ctrl+F</code> multi-tab Find &amp; Replace, async sorting, live formulas (<code>XLOOKUP</code>, <code>SUMIFS</code>, <code>SUBTOTAL</code>, <code>=IMPORTRANGE</code>, <code>=FILTER</code>), and 4-Mode Smart Import/Merge (Insert Tabs, Replace, Append, or Key-Matched Upsert).</li>
+          <li>Click <span class="ui-btn">Share</span> to set company permissions, 4-Tier Bundle ACL column/row masking, or live <span class="ui-tab">Anyone with the link</span> (<code>Viewer</code> / <code>Commenter</code> / <code>Editor</code>) access.</li>
+        </ul>
+
+        <h3 id="sec-07-3">07.3 Role-Scoped <code>Show My Records</code> Views &amp; Multi-Term <code>+</code> Blind Lookup</h3>
+        <ol>
+          <li><strong><code>Assigned to Me</code> vs. <code>Managed / Workspace Views</code>:</strong> Staff open views under <span class="ui-tab">Assigned to Me</span> inside the lightweight viewer (zero full-workbook download). Creators/Executives manage views under <span class="ui-tab">Managed / Workspace Views</span> (<span class="ui-btn">Open</span>, <span class="ui-btn">Studio</span>, <span class="ui-btn">Rename</span>, <span class="ui-btn">Duplicate</span>, <span class="ui-btn">Delete</span>).</li>
+          <li><strong>Creating a View:</strong> Tap <span class="ui-btn">Create Records View from Sheet</span> → pick your Masterfile &amp; <code>Data Tab • Header Row N</code> → choose <strong><code>Strict Blind Lookup</code></strong> (or <code>Clean Table</code> / <code>Split Review</code> / <code>Status Cards</code>), set per-column <code>Hidden | View Only | Can Edit</code> permissions, and assign target staff/teams/roles.</li>
+          <li><strong>Stacking Multiple <span class="ui-btn">+</span> (<span class="badge-and">AND</span>) Row Filters in Blind Lookup:</strong>
+            <ul>
+              <li>Inside <strong><code>Spotlight Key Lookup</code></strong> (tap <span class="ui-btn">View columns</span> to check searchable headers), enter your first keyword in <strong><code>Enter Site ID, Invoice No, or Serial...</code></strong>.</li>
+              <li>Click the <span class="ui-btn">+</span> button beside the search bar to add extra <span class="badge-and">AND</span> filter rows — every stacked term must match <em>on the exact same Masterfile row</em> (runs in <code>&lt; 200ms</code> across 2,600+ rows; click <code>×</code> to remove a filter row).</li>
+              <li>Tap <span class="ui-btn">Lookup</span> (or press <code>Enter</code>) to view and update permitted cells with instant two-way Masterfile write-back!</li>
+            </ul>
+          </li>
+        </ol>
+
+        <h3 id="sec-07-4">07.4 Publishing <code>Show My Forms</code> Linked to Sheets (&amp; Deleting Obsolete Forms)</h3>
+        <ul>
+          <li>Open <span class="ui-tab">Show My Forms</span> → tap <span class="ui-btn">Create Form from Sheet</span> (auto-maps headers from <code>detectedHeaderRow</code> and skips formula columns) or <span class="ui-btn">Blank Form</span>.</li>
+          <li>Configure <strong>Destination Sheet &amp; Table Binding</strong> (New Tab vs. Existing Tab, Append vs. Merge-by-Key), multi-section routing, and internal/public sharing. Field submissions confirm optimistically in <code>&lt; 250ms</code> (<em>"Response Recorded"</em> + <em>"Syncing to sheet..."</em>).</li>
+          <li><strong>Safe Deletion:</strong> Click Delete on an obsolete form → confirm <span class="ui-tab">Delete Form?</span> → click <span class="ui-btn">Delete Form</span>. The linked <code>Show My Sheets</code> workbook and 100% of existing spreadsheet rows remain completely intact.</li>
+        </ul>
+
+        <h3 id="sec-07-5">07.5 <code>Show My Docs</code>, <code>Document Vault</code> &amp; <code>Data</code> (<code>Pivots</code> &amp; <code>Reports</code>)</h3>
+        <ul>
+          <li><strong><code>Show My Docs</code>, <code>Presentations</code> &amp; <code>Draw</code>:</strong> Author paginated SOPs with redline <code>Suggesting</code> mode (<code>.docx</code>/<code>.pdf</code>), slide decks (<code>.pptx</code>), and scaled technical drawings / redlined PDF blueprints (<span class="ui-btn">Attach to Field Task</span>).</li>
+          <li><strong><code>Document Vault</code>:</strong> Centralized archive for official PDFs, signed payment receipts, and chat files saved via <span class="ui-btn">Save to Document Vault</span>, complete with in-app PDF text search and anchored <strong>Pin Comments</strong>.</li>
+          <li><strong><code>Data</code> Domain:</strong> Switch between <span class="ui-tab">Pivots</span> (<code>Day 1 Ready</code> multi-sheet Pivot Builder), <span class="ui-tab">Reports</span> (3-hourly/daily cadence &amp; KPI PDF/CSV exports), and <span class="ui-tab">Graphical Data</span> (<code>fl_chart</code> analytics).</li>
+        </ul>
+
+        <div class="exercise-card">
+          <div class="exercise-header">
+            <span>Live Hands-On Exercise 07 — Multi-Term Records Lookup &amp; Sheet Form</span>
+            <span class="meta-pill">7 Minutes</span>
+          </div>
+          Everyone taps <span class="ui-tab">Library</span> → top-right 9-dot <span class="ui-btn">Library App Switcher</span> → <span class="ui-tab">Show My Records</span>. Open the view under <span class="ui-tab">Assigned to Me</span>, enter a site/region keyword, tap <span class="ui-btn">+</span> to stack a second <span class="badge-and">AND</span> condition on the same row, and tap <span class="ui-btn">Lookup</span>. Next, jump via <span class="ui-btn">Library App Switcher</span> to <span class="ui-tab">Show My Forms</span> and submit 1 live entry.
+        </div>
+      </section>
+
+      <!-- SECTION 08 -->
+      <section class="manual-section" id="sec-08">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">08</span>
+            <h2>Approvals, Requisitions &amp; Corporate Bank Portal Wallet</h2>
+          </div>
+          <span class="role-projection-tag">Project: Staff Request → Executive Bank Portal &amp; Receipt</span>
+        </div>
+
+        <h3 id="sec-08-1">08.1 Selecting &amp; Configuring <code>Corporate Bank Portal</code> Mode</h3>
+        <ol>
+          <li><strong>First-Time Selection:</strong> Executive opens <span class="ui-tab">Wallet</span> → on <span class="ui-tab">Choose Your Company Banking System</span>, tap <strong><code>Corporate Bank Portal (Direct Internet Banking Link)</code></strong> → review <em>How This Mode Works</em> → tap <span class="ui-btn">Select This Banking System</span>.</li>
+          <li><strong>Configure via Top-Right <span class="ui-btn">⚙</span> (<code>Wallet Settings</code>):</strong>
+            <ul>
+              <li><strong><code>Bank Portal Label (Optional)</code>:</strong> e.g., <code>FirstBank FirstOnline Corporate</code> or <code>GTBank GAPS</code>.</li>
+              <li><strong><code>Corporate Bank Portal URL</code>:</strong> e.g., <code>https://www.firstbanknigeria.com</code> → click <span class="ui-btn">Test Bank Link in Browser</span> to verify native Chrome/Safari tab launch (never inside an iframe).</li>
+              <li><strong><code>Company Letterhead Receipt PDF</code>:</strong> Enter <strong><code>Authorized Signatory Title</code></strong> (e.g., <code>Chief Executive Officer</code>) and <strong><code>Receipt Footer Note (Optional)</code></strong> (company name &amp; logo sync from <code>Company Profile &amp; Branding</code>).</li>
+              <li>Click <span class="ui-btn">Save Bank Portal Settings</span>.</li>
+            </ul>
+          </li>
+        </ol>
+
+        <h3 id="sec-08-2">08.2 Staff Submitting Payout &amp; Expense Requests</h3>
+        <ol>
+          <li>Staff open <span class="ui-tab">Wallet</span> (non-custodial <code>ALLOWANCE &amp; REIMBURSEMENT LEDGER</code>) and tap <span class="ui-btn">Request Payout</span> <em>(or Executives/PMOs click <span class="ui-btn">New Payment Request</span>)</em>.</li>
+          <li>In <span class="ui-tab">Request Payout (Executive Approval Queue)</span>, select <strong><code>Destination Bank</code></strong>, enter the <strong><code>10-Digit Account Number</code></strong>, enter <strong><code>Recipient Account Name</code></strong>, enter the <strong>Amount (<code>₦</code>)</strong> and <strong><code>Purpose / Narration</code></strong>, and submit.</li>
+        </ol>
+
+        <h3 id="sec-08-3">08.3 Deep-Linked Notification, 1-Tap Copy Strip, Token Transfer &amp; Vault Receipt PDF</h3>
+        <div class="flow-strip">
+          <div class="flow-step">
+            <div class="flow-step-num">STEP 1</div>
+            <div class="flow-step-title">Tap Deep-Linked Alert</div>
+            <p class="flow-step-desc">Executive taps the payout alert in <span class="ui-tab">Notifications</span> → lands directly on the highlighted card stamped <span class="ui-btn">OPENED FROM NOTIFICATION — READY TO PAY</span>.</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">STEP 2</div>
+            <div class="flow-step-title">Open Bank Portal to Pay</div>
+            <p class="flow-step-desc">Click <span class="ui-btn">Open Bank Portal to Pay</span>. Use the 1-tap copy chips (<span class="ui-tab">Beneficiary</span>, <span class="ui-tab">Bank</span>, <span class="ui-tab">Account No.</span>, <span class="ui-tab">Exact Amount</span>, <span class="ui-tab">Narration</span>) + click <span class="ui-btn">Open Bank Portal</span>.</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">STEP 3</div>
+            <div class="flow-step-title">Authorize w/ Bank Token</div>
+            <p class="flow-step-desc">Paste copied values into your commercial bank's web portal in the browser tab and authorize the NIP transfer with your corporate token.</p>
+          </div>
+          <div class="flow-step">
+            <div class="flow-step-num">STEP 4</div>
+            <div class="flow-step-title">Mark Paid &amp; Issue Receipt</div>
+            <p class="flow-step-desc">Paste optional NIP Session ID / screenshot and click <span class="ui-btn">Mark Paid &amp; Issue Receipt</span> → archives branded PDF straight to <span class="ui-tab">Document Vault</span>!</p>
+          </div>
+        </div>
+
+        <p><strong>Immediate Post-Payment Outputs:</strong> Both Executive and requester can click <span class="ui-btn">Preview / Print PDF</span>, <span class="ui-btn">Download / Share PDF</span>, or <span class="ui-btn">View Receipt PDF</span> on the settled card, while Finance/Auditors find every official <strong>Company Letterhead Payment Receipt PDF</strong> permanently archived inside <span class="ui-tab">Library</span> → <span class="ui-tab">Document Vault</span>.</p>
+
+        <div class="exercise-card">
+          <div class="exercise-header">
+            <span>Live Hands-On Exercise 08 — End-to-End Corporate Bank Portal Payout</span>
+            <span class="meta-pill">7 Minutes</span>
+          </div>
+          Have one staff member submit a practice <span class="ui-btn">Request Payout</span>. On the Executive projector, tap the <span class="ui-tab">Notifications</span> bell → tap the payout notification → click <span class="ui-btn">Open Bank Portal to Pay</span> → demonstrate 1-tap copying <span class="ui-tab">Account No.</span> &amp; <span class="ui-tab">Exact Amount</span> and launching <span class="ui-btn">Open Bank Portal</span> → enter a demo reference and click <span class="ui-btn">Mark Paid &amp; Issue Receipt</span> → open <span class="ui-tab">Document Vault</span> to display the archived Letterhead PDF!
+        </div>
+      </section>
+
+      <!-- SECTION 09 -->
+      <section class="manual-section" id="sec-09">
+        <div class="section-header-bar">
+          <div class="section-title-wrap">
+            <span class="sec-number">09</span>
+            <h2>Quick Field Troubleshooting &amp; FAQ</h2>
+          </div>
+          <span class="role-projection-tag">All Roles — Field Support Reference</span>
+        </div>
+
+        <h3 id="sec-09-1">09.1 Slow or Offline Sync Behavior (<code>Offline Sync Engine</code>)</h3>
+        <ul>
+          <li><strong>Is my work safe if 4G drops?</strong> Yes. Tasks, forensic photos/videos, chat messages, form submissions, and record edits are stored locally in SQLite outboxes and sync automatically when signal returns.</li>
+          <li><strong>How to inspect &amp; force sync:</strong> Go to <span class="ui-tab">Settings &amp; Preferences</span> → <span class="ui-tab">Offline Sync &amp; Storage</span> (<span class="ui-tab">Offline Sync Engine</span>). Confirm <span class="badge-ok">All local changes synchronized</span> or tap <span class="ui-btn">Sync Now</span>. Stalled background uploads can also be retried in 1 tap via <span class="ui-tab">Notifications</span> → <span class="ui-btn">Retry Sync</span>.</li>
+        </ul>
+
+        <h3 id="sec-09-2">09.2 Enabling Browser &amp; Phone GPS / Camera / Mic Permissions</h3>
+        <ul>
+          <li><strong>Android Phone (Fixing <span class="badge-warn">COARSE / UNVERIFIED LOCATION</span> or Gate Blocks):</strong>
+            <ol>
+              <li>Turn ON Android system <strong>Location</strong> in the quick-settings shade (enable <em>Use precise location / Google Location Accuracy</em>).</li>
+              <li>Open <span class="ui-tab">Settings &amp; Preferences</span> → <span class="ui-tab">Device &amp; Sensor Permissions</span> to verify GPS, Camera, Microphone, and Notifications, or open <strong>Android Settings → Apps → Show My Work → Permissions</strong> and set all 4 to <strong>Allowed</strong> + <strong>Battery → Unrestricted</strong>.</li>
+              <li>Wait 5–10 seconds with clear sky/window view before tapping <span class="ui-btn">Capture Proof</span> so accuracy locks inside <code>±50m</code> (<span class="badge-ok">VERIFIED AUTHENTIC</span>).</li>
+            </ol>
+          </li>
+          <li><strong>Web Browser (Chrome / Edge / Safari):</strong> Click the <strong>Padlock / Tune icon</strong> at the left of the address bar on <code>https://showmywork.xyz/app/</code>, set <strong>Location</strong>, <strong>Camera</strong>, and <strong>Microphone</strong> to <strong>Allow</strong>, and refresh the page.</li>
+        </ul>
+
+        <h3 id="sec-09-3">09.3 Switching Wallet Settings &amp; Modes Safely</h3>
+        <ul>
+          <li><strong>Updating Bank URL or Signatory Title:</strong> Open <span class="ui-tab">Wallet</span> → click top-right <span class="ui-btn">⚙</span> (<span class="ui-tab">Wallet Settings</span>) → edit fields → click <span class="ui-btn">Save Bank Portal Settings</span>.</li>
+          <li><strong>Switching Banking Rails Without Losing Data:</strong> Inside <span class="ui-btn">⚙</span> (<span class="ui-tab">Wallet Settings</span>), scroll to <strong><code>POLICIES &amp; SYSTEM MODE</code></strong> and tap <span class="ui-btn">Change / Switch Banking System</span>. Returns cleanly to <span class="ui-tab">Choose Your Company Banking System</span> while keeping 100% of past ledger entries, payout history, and archived <span class="ui-tab">Document Vault</span> PDF receipts intact.</li>
+          <li><strong>Forgot Password / PIN / 2FA Device Change:</strong> Use <span class="ui-btn">Forgot Password?</span> on <code>/login</code> for email recovery, reset your 4-digit Wallet PIN inside <span class="ui-tab">Banking &amp; Wallet Security</span>, or sign in with one of your saved <strong>2FA Backup Codes</strong> when switching phones.</li>
+        </ul>
+      </section>
+
+      <footer class="doc-footer">
+        <span>Show My Work (<code>recursive-v2.6</code>) — Enterprise Training Guide &amp; Complete User Manual</span>
+        <span>Self-Contained Offline HTML &amp; Print-to-PDF Edition</span>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const htmlEl = document.documentElement;
+      const themeBtn = document.getElementById('themeToggleBtn');
+      const printBtn = document.getElementById('printPdfBtn');
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const sidebar = document.getElementById('sidebarNav');
+      const backdrop = document.getElementById('sidebarBackdrop');
+      const searchInput = document.getElementById('sectionSearchInput');
+      const prevBtn = document.getElementById('prevSecBtn');
+      const nextBtn = document.getElementById('nextSecBtn');
+      const navLinks = Array.from(document.querySelectorAll('.nav-link'));
+      const subLinks = Array.from(document.querySelectorAll('.subnav-list a'));
+      const sections = [
+        document.getElementById('master-index'),
+        ...Array.from(document.querySelectorAll('.manual-section'))
+      ].filter(Boolean);
+
+      // Theme Persistence
+      const savedTheme = localStorage.getItem('smw_manual_theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') {
+        htmlEl.setAttribute('data-theme', savedTheme);
+      }
+      function syncThemeLabel() {
+        const isDark = htmlEl.getAttribute('data-theme') === 'dark';
+        themeBtn.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+      }
+      syncThemeLabel();
+
+      themeBtn.addEventListener('click', function () {
+        const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        htmlEl.setAttribute('data-theme', next);
+        localStorage.setItem('smw_manual_theme', next);
+        syncThemeLabel();
+      });
+
+      // Print to PDF
+      printBtn.addEventListener('click', function () {
+        window.print();
+      });
+
+      // Mobile Drawer Toggle
+      function closeDrawer() {
+        sidebar.classList.remove('open');
+        backdrop.classList.remove('open');
+      }
+      mobileMenuBtn.addEventListener('click', function () {
+        sidebar.classList.toggle('open');
+        backdrop.classList.toggle('open');
+      });
+      backdrop.addEventListener('click', closeDrawer);
+      [...navLinks, ...subLinks].forEach(function (link) {
+        link.addEventListener('click', closeDrawer);
+      });
+
+      // Live Stage Completion Checkboxes
+      const checks = Array.from(document.querySelectorAll('.stage-check'));
+      const countLabel = document.getElementById('progressCountLabel');
+      const barFill = document.getElementById('progressBarFill');
+      const savedStages = JSON.parse(localStorage.getItem('smw_manual_stages_v26') || '{}');
+
+      function updateProgressUI() {
+        const done = checks.filter(function (c) { return c.checked; }).length;
+        countLabel.textContent = done + ' / ' + checks.length;
+        barFill.style.width = ((done / checks.length) * 100).toFixed(0) + '%';
+      }
+
+      checks.forEach(function (chk) {
+        const key = chk.getAttribute('data-stage');
+        if (savedStages[key]) chk.checked = true;
+        chk.addEventListener('change', function () {
+          savedStages[key] = chk.checked;
+          localStorage.setItem('smw_manual_stages_v26', JSON.stringify(savedStages));
+          updateProgressUI();
+        });
+      });
+      updateProgressUI();
+
+      // Active Section Scroll-Spy
+      let activeIndex = 0;
+      function setActiveById(id) {
+        navLinks.forEach(function (link, idx) {
+          const match = link.getAttribute('href') === '#' + id;
+          link.classList.toggle('active', match);
+          if (match) activeIndex = idx;
+        });
+      }
+
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              setActiveById(entry.target.id);
+            }
+          });
+        }, { rootMargin: '-80px 0px -70% 0px', threshold: 0 });
+
+        sections.forEach(function (sec) { observer.observe(sec); });
+      }
+
+      function jumpRelative(delta) {
+        const visibleSections = sections.filter(function (s) {
+          return !s.classList.contains('hidden-by-filter');
+        });
+        if (!visibleSections.length) return;
+        const currentId = (navLinks[activeIndex] && navLinks[activeIndex].getAttribute('href') || '#master-index').slice(1);
+        let curPos = visibleSections.findIndex(function (s) { return s.id === currentId; });
+        if (curPos === -1) curPos = 0;
+        const nextPos = Math.max(0, Math.min(visibleSections.length - 1, curPos + delta));
+        visibleSections[nextPos].scrollIntoView({ behavior: 'smooth', block: 'start' });
+        setActiveById(visibleSections[nextPos].id);
+      }
+
+      prevBtn.addEventListener('click', function () { jumpRelative(-1); });
+      nextBtn.addEventListener('click', function () { jumpRelative(1); });
+
+      // Live Section & Keyword Filter + '/' Shortcut
+      searchInput.addEventListener('input', function () {
+        const q = searchInput.value.trim().toLowerCase();
+        document.querySelectorAll('.manual-section').forEach(function (sec) {
+          const match = !q || sec.textContent.toLowerCase().includes(q);
+          sec.classList.toggle('hidden-by-filter', !match);
+          const navLink = document.querySelector('.nav-link[href="#' + sec.id + '"]');
+          if (navLink && navLink.closest('li')) {
+            navLink.closest('li').style.display = match ? '' : 'none';
+          }
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        const tag = (document.activeElement && document.activeElement.tagName) || '';
+        const isTyping = tag === 'INPUT' || tag === 'TEXTAREA';
+        if (e.key === '/' && !isTyping) {
+          e.preventDefault();
+          searchInput.focus();
+        } else if (e.key === 'ArrowRight' && !isTyping && !e.metaKey && !e.ctrlKey && !e.altKey) {
+          jumpRelative(1);
+        } else if (e.key === 'ArrowLeft' && !isTyping && !e.metaKey && !e.ctrlKey && !e.altKey) {
+          jumpRelative(-1);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
